@@ -1,0 +1,556 @@
+{
+  "scope": "Static structure only. No Mermaid render, simulation, execution, or completeness proof.",
+  "checks": 137,
+  "passed": 137,
+  "failed": [],
+  "details": [
+    {
+      "passed": true,
+      "check": "L0: diagram count"
+    },
+    {
+      "passed": true,
+      "check": "L0/0: actual diagram edges and categories"
+    },
+    {
+      "passed": true,
+      "check": "L0/0: LR notation"
+    },
+    {
+      "passed": true,
+      "check": "L0: process 0 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L1: diagram count"
+    },
+    {
+      "passed": true,
+      "check": "L1/0: actual diagram edges and categories"
+    },
+    {
+      "passed": true,
+      "check": "L1/0: LR notation"
+    },
+    {
+      "passed": true,
+      "check": "L1: process 1 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L1: process 2 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L1: process 3 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L0→L1: parent 0 balanced including peers"
+    },
+    {
+      "passed": true,
+      "check": "L2: diagram count"
+    },
+    {
+      "passed": true,
+      "check": "L2/1: actual diagram edges and categories"
+    },
+    {
+      "passed": true,
+      "check": "L2/1: LR notation"
+    },
+    {
+      "passed": true,
+      "check": "L2: process 1.1 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L2: process 1.2 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L1→L2: parent 1 balanced including peers"
+    },
+    {
+      "passed": true,
+      "check": "L2/2: actual diagram edges and categories"
+    },
+    {
+      "passed": true,
+      "check": "L2/2: LR notation"
+    },
+    {
+      "passed": true,
+      "check": "L2: process 2.1 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L2: process 2.2 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L1→L2: parent 2 balanced including peers"
+    },
+    {
+      "passed": true,
+      "check": "L2/3: actual diagram edges and categories"
+    },
+    {
+      "passed": true,
+      "check": "L2/3: LR notation"
+    },
+    {
+      "passed": true,
+      "check": "L2: process 3.1 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L2: process 3.2 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L1→L2: parent 3 balanced including peers"
+    },
+    {
+      "passed": true,
+      "check": "L3: diagram count"
+    },
+    {
+      "passed": true,
+      "check": "L3/2.2: actual diagram edges and categories"
+    },
+    {
+      "passed": true,
+      "check": "L3/2.2: LR notation"
+    },
+    {
+      "passed": true,
+      "check": "L3: process 2.2.1 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L3: process 2.2.2 circle and name"
+    },
+    {
+      "passed": true,
+      "check": "L2→L3: parent 2.2 balanced including peers"
+    },
+    {
+      "passed": true,
+      "check": "Event List ↔ Context labels"
+    },
+    {
+      "passed": true,
+      "check": "Context ↔ L0 directions and entities"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary Front → Front Sensor Input → 0"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary Left → Left Sensor Input → 0"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary Right → Right Sensor Input → 0"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary Dust → Dust Sensor Input → 0"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary 0 → Direction → Drive"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary 0 → Clean → Cleaner"
+    },
+    {
+      "passed": true,
+      "check": "L0: dictionary Clock → Current Tick → 0"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary Front → Front Sensor Input → 1"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary Left → Left Sensor Input → 1"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary Right → Right Sensor Input → 1"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary Dust → Dust Sensor Input → 1"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary 1 → Obstacle Status → 2"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary 1 → Dust Status → 2"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary 2 → Motion Intent → 3"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary 2 → Cleaning Intent → 3"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary 3 → Direction → Drive"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary 3 → Clean → Cleaner"
+    },
+    {
+      "passed": true,
+      "check": "L1: dictionary Clock → Current Tick → 2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary Front → Front Sensor Input → 1.1"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary Left → Left Sensor Input → 1.1"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary Right → Right Sensor Input → 1.1"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary Dust → Dust Sensor Input → 1.2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 1.1 → Obstacle Status → 2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 1.2 → Dust Status → 2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 1 → Obstacle Status → 2.1"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 1 → Dust Status → 2.2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 2.1 → Obstacle Situation → 2.2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 2.2 → Motion Intent → 3"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 2.2 → Cleaning Intent → 3"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary Clock → Current Tick → 2.2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 2 → Motion Intent → 3.1"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 2 → Cleaning Intent → 3.2"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 3.1 → Direction → Drive"
+    },
+    {
+      "passed": true,
+      "check": "L2: dictionary 3.2 → Clean → Cleaner"
+    },
+    {
+      "passed": true,
+      "check": "L3: dictionary 2.1 → Obstacle Situation → 2.2.1"
+    },
+    {
+      "passed": true,
+      "check": "L3: dictionary 1 → Dust Status → 2.2.1"
+    },
+    {
+      "passed": true,
+      "check": "L3: dictionary 2.2.1 → Action Plan → 2.2.2"
+    },
+    {
+      "passed": true,
+      "check": "L3: dictionary 2.2.2 → Motion Intent → 3"
+    },
+    {
+      "passed": true,
+      "check": "L3: dictionary 2.2.2 → Cleaning Intent → 3"
+    },
+    {
+      "passed": true,
+      "check": "L3: dictionary Clock → Current Tick → 2.2.1"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 0: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 0: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 0: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 0: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.1: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.1: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.1: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.1: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.2: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.2: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.2: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 1.2: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.1: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.1: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.1: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.1: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.1: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.1: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.1: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.1: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.2: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.2: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.2: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 3.2: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.1: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.1: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.1: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.1: parent"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.2: present"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.2: exact Inputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.2: exact Outputs"
+    },
+    {
+      "passed": true,
+      "check": "PSPEC 2.2.2: parent"
+    },
+    {
+      "passed": true,
+      "check": "All 12 processes have exactly one specification; no Level 4 PSPEC"
+    },
+    {
+      "passed": true,
+      "check": "FSM 1: declared states and notation"
+    },
+    {
+      "passed": true,
+      "check": "FSM 1: syntactic reachability only"
+    },
+    {
+      "passed": true,
+      "check": "L0: Current Tick reaches 0 exactly once"
+    },
+    {
+      "passed": true,
+      "check": "L1: Current Tick reaches 2 exactly once"
+    },
+    {
+      "passed": true,
+      "check": "L2: Current Tick reaches 2.2 exactly once"
+    },
+    {
+      "passed": true,
+      "check": "L3: Current Tick reaches 2.2.1 exactly once"
+    },
+    {
+      "passed": true,
+      "check": "Current Tick is Data, not a Boolean sensor/control pulse"
+    },
+    {
+      "passed": true,
+      "check": "FSM boundary consumes Current Tick"
+    },
+    {
+      "passed": true,
+      "check": "FSM derives elapsed from external Tick and saved start"
+    },
+    {
+      "passed": true,
+      "check": "L0: declares time provider"
+    },
+    {
+      "passed": true,
+      "check": "L1: declares time provider"
+    },
+    {
+      "passed": true,
+      "check": "L2: declares time provider"
+    },
+    {
+      "passed": true,
+      "check": "L3: declares time provider"
+    }
+  ]
+}

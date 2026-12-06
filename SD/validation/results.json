@@ -1,0 +1,396 @@
+{
+  "scope": "Static document structure and traceability only; no execution, formal FSM proof or Mermaid rendering.",
+  "checks": 97,
+  "passed": 97,
+  "failed": [],
+  "details": [
+    {
+      "passed": true,
+      "check": "Structure Chart uses TB"
+    },
+    {
+      "passed": true,
+      "check": "14 design modules declared"
+    },
+    {
+      "passed": true,
+      "check": "All call endpoints declared"
+    },
+    {
+      "passed": true,
+      "check": "Main is sole root"
+    },
+    {
+      "passed": true,
+      "check": "Main calls Controller"
+    },
+    {
+      "passed": true,
+      "check": "Each nonroot module has one caller"
+    },
+    {
+      "passed": true,
+      "check": "Call tree reachable and acyclic"
+    },
+    {
+      "passed": true,
+      "check": "Responsibilities cover all modules"
+    },
+    {
+      "passed": true,
+      "check": "Main: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "Controller: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "ReadProgress: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "ReadSensors: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "AcquireSnapshot: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "InterpretObstacle: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "InterpretDust: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "EvaluateSituation: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "AdvanceFSM: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "SelectTurn: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "SplitPlan: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "WriteOutputs: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "SendDirection: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "SendClean: described callees match chart"
+    },
+    {
+      "passed": true,
+      "check": "Interface table exactly covers call edges"
+    },
+    {
+      "passed": true,
+      "check": "Main: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "Controller: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "ReadProgress: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "ReadSensors: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "AcquireSnapshot: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "InterpretObstacle: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "InterpretDust: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "EvaluateSituation: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "AdvanceFSM: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "SelectTurn: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "SplitPlan: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "WriteOutputs: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "SendClean: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "SendDirection: inputs, returns and control documented"
+    },
+    {
+      "passed": true,
+      "check": "All SA Level 0-3 processes mapped"
+    },
+    {
+      "passed": true,
+      "check": "SA 0: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 0: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 1: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 1: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 1.1: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 1.1: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 1.2: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 1.2: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 2: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 2: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.1: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.1: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.2: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.2: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.2.1: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.2.1: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.2.2: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 2.2.2: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 3: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 3: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 3.1: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 3.1: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "SA 3.2: process name preserved"
+    },
+    {
+      "passed": true,
+      "check": "SA 3.2: declared modules and rationale"
+    },
+    {
+      "passed": true,
+      "check": "Every SD module has SA traceability"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Obstacle Status"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Dust Status"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Current Tick"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Obstacle Situation"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Action Plan"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Motion Intent"
+    },
+    {
+      "passed": true,
+      "check": "Transform boundary flow: Cleaning Intent"
+    },
+    {
+      "passed": true,
+      "check": "Transform analysis covers all SA leaves"
+    },
+    {
+      "passed": true,
+      "check": "structure_chart.md: link transform_analysis.md"
+    },
+    {
+      "passed": true,
+      "check": "structure_chart.md: link review_report.md"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link transform_analysis.md"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link structure_chart.md"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link validation/validate_sd.py"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link validation/results.json"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link ../SA/validation/results.json"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link ../../AGENTS.md"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link ../../.agents/skills/sd-structured-chart/SKILL.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/review_report.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/event_list.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/context_diagram.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/DFD/dfd_level_0.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/DFD/dfd_level_1.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/DFD/dfd_level_2.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/DFD/dfd_level_3.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/DFD/dfd_level_4_fsm.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/data_dictionary.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/process_specification.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../SA/requirements_clarifications.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link structure_chart.md"
+    },
+    {
+      "passed": true,
+      "check": "Transform: external Current Tick reaches Central"
+    },
+    {
+      "passed": true,
+      "check": "Information exchange: ReadProgress returns Tick as data"
+    },
+    {
+      "passed": true,
+      "check": "Information exchange: Controller passes Tick to AdvanceFSM"
+    },
+    {
+      "passed": true,
+      "check": "ReadProgress interface traces return to Current Tick"
+    },
+    {
+      "passed": true,
+      "check": "SD elapsed calculation uses saved start"
+    }
+  ]
+}
