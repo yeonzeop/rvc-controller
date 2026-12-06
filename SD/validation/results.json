@@ -1,7 +1,7 @@
 {
   "scope": "Static document structure and traceability only; no execution, formal FSM proof or Mermaid rendering.",
-  "checks": 97,
-  "passed": 97,
+  "checks": 100,
+  "passed": 100,
   "failed": [],
   "details": [
     {
@@ -298,6 +298,10 @@
     },
     {
       "passed": true,
+      "check": "structure_chart.md: link ../docs/reimplementation_preparation.md"
+    },
+    {
+      "passed": true,
       "check": "review_report.md: link transform_analysis.md"
     },
     {
@@ -318,11 +322,15 @@
     },
     {
       "passed": true,
-      "check": "review_report.md: link ../../AGENTS.md"
+      "check": "review_report.md: link ../AGENTS.md"
     },
     {
       "passed": true,
-      "check": "review_report.md: link ../../.agents/skills/sd-structured-chart/SKILL.md"
+      "check": "review_report.md: link ../skills/sd-structured-chart/SKILL.md"
+    },
+    {
+      "passed": true,
+      "check": "review_report.md: link ../docs/reimplementation_preparation.md"
     },
     {
       "passed": true,
@@ -371,6 +379,10 @@
     {
       "passed": true,
       "check": "transform_analysis.md: link structure_chart.md"
+    },
+    {
+      "passed": true,
+      "check": "transform_analysis.md: link ../docs/reimplementation_preparation.md"
     },
     {
       "passed": true,

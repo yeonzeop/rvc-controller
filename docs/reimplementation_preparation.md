@@ -1,0 +1,85 @@
+# RVC 재구현 준비 기록
+
+기록일: 2026-12-06 (Asia/Seoul). 범위: 요구사항·SA·SD·관련 스킬의 문서 정리. 이번 사용자 지시는 생산 코드 구현이나 TDD 착수를 허용하지 않는다. 과거 SA/SD 승인 기록은 보존하되 현재 개정본의 구현 승인으로 재사용하지 않는다.
+
+## 기준과 확인 자료
+
+요구사항은 [원문](preliminary_requirements.md)과 [보완 기록](../SA/requirements_clarifications.md)을 함께 적용한다. [AGENTS.md](../AGENTS.md)의 SA → SD → 승인 후 TDD → 시스템 테스트 순서를 유지한다. 이번 확인 시 저장소에는 생산 C 소스, 빌드 구성, 단위 테스트, 시뮬레이터가 없었으며 새로 만들지 않았다.
+
+- SA: [Event List](../SA/event_list.md), [Context](../SA/context_diagram.md), [DFD 0](../SA/DFD/dfd_level_0.md), [DFD 1](../SA/DFD/dfd_level_1.md), [DFD 2](../SA/DFD/dfd_level_2.md), [DFD 3](../SA/DFD/dfd_level_3.md), [FSM](../SA/DFD/dfd_level_4_fsm.md), [사전](../SA/data_dictionary.md), [프로세스 명세](../SA/process_specification.md), [검토 보고서](../SA/review_report.md).
+- SD: [Transform Analysis](../SD/transform_analysis.md), [Structure Chart](../SD/structure_chart.md), [검토 보고서](../SD/review_report.md).
+- 스킬: 저장소 `skills/`의 SA 5종, SD, TDD, C 구현, 시스템 테스트 스킬을 읽었다. 이번 수정은 아래 결정과 관련된 스킬 지침으로 한정한다.
+
+## 결정 기록
+
+### D-01 — TurnComplete를 내부 조건으로 유지
+
+- 근거 문서: 사용자 지시(2026-12-06), 보완 요구사항 Q3/Q4, FSM의 경계와 내부 상태, 사전의 `TurnComplete / Internal condition` 정의.
+- 관찰 결과: Context와 DFD의 외부 입력은 네 센서와 Current Tick뿐이다. 반면 Event List와 과거 검토 보고서는 TurnComplete 경계 결정을 유보했고, SD의 ReadProgress는 완료 정보를 “실행 환경에서 취득”한다고 기술하여 외부 입력으로 해석될 여지가 있었다.
+- 결정·변경 이유: TurnComplete는 선택한 90도/180도 목표 각도 달성의 내부 조건이다. SA 설명과 SD 책임·인터페이스 문구를 일치시킨다. Progress.turn_complete는 모듈 간 내부 제어 정보로 유지하며 외부 API, 센서, 시뮬레이터 입력 필드로 노출하지 않는다. Current Tick은 외부 입력으로 유지한다. 호출 계층, FSM 전이, 회전 중 센서 무시 및 완료 후 새 묶음 재평가는 바꾸지 않는다.
+- 미정 사항: 내부 완료 판정 방법과 이를 검증할 내부 테스트 경계는 아직 정의되지 않았다. 현재 문서만으로 구현 준비가 완전히 끝났다고 볼 수 없다. Current Tick만으로 회전 각도를 알 수 있다고 가정하거나 1 Tick 회전, 각속도, 완료 센서를 추가하지 않는다. 다음 설계 검토에서 구체화하고 근거와 승인 범위를 기록한다.
+- 검증 결과: 기존 검증기의 DFD balancing·입출력·FSM 구조·SD 호출 관계 점검과 변경 문구 검토로 확인한다. 실행 결과는 아래 V-01/V-02/V-03에 기록한다. 이 검증은 실제 회전 완료 알고리즘의 동작 증명이 아니다.
+
+### D-02 — 세 커버리지 목표를 각각 90% 이상으로 명시
+
+- 근거 문서: 사용자 지시(2026-12-06), [Testing Policy](../AGENTS.md), [TDD 스킬](../skills/impl-tdd-development/SKILL.md), [C 구현 스킬](../skills/impl-c-implementation/SKILL.md).
+- 관찰 결과: 기존 지침은 측정·보고를 요구했고 스킬은 line/branch 측정만 요구했다. Statement·MC/DC와 각 90% 기준은 없었다.
+- 결정·변경 이유: Statement >= 90%, Branch >= 90%, MC/DC >= 90%를 독립적인 완료 기준으로 추가한다. 평균값으로 판정하거나 line coverage를 Statement로, Branch를 MC/DC로 대체하지 않는다. AGENTS, 보완 요구사항, SD 준비 기준과 TDD/C 구현 스킬에 반영한다.
+- 검증 결과: 문서 대조로 세 기준의 일치를 확인한다(V-03). 현재는 생산 코드와 테스트가 없으므로 세 수치 모두 **미측정**이며 0%나 달성으로 보고하지 않는다. 측정 도구 지원 여부도 미검증이다.
+
+### D-03 — 중요한 결정의 증거와 검증 한계를 함께 기록
+
+- 근거 문서: 사용자 지시(2026-12-06), AGENTS의 추적성·단계 승인·실행 없는 검증 성공 주장 금지, SA/SD 검토 보고서.
+- 관찰 결과: 기존 문서에는 결정과 일부 승인·검증 이력이 있지만, 중요한 결정마다 근거·관찰·변경 이유·검증 결과를 남기는 공통 의무는 없었다.
+- 결정·변경 이유: 이 문서를 결정 기록의 시작점으로 삼고 AGENTS와 수정 대상 스킬에서 연결한다. 이후 중요한 결정에도 아래 양식을 적용한다. 정적 문서 검사, 실행 테스트, 사람의 승인을 서로 구분하여 기록한다.
+- 검증 결과: D-01부터 D-04까지 근거·관찰·이유·검증 항목을 기록했다. 과거 승인과 이번 문서 정리 허용 범위를 구분했으며 구현·단위/시스템 테스트는 시작하지 않았다(V-03).
+
+### D-04 — 기존 산출물 위치를 보존하고 참조를 복구
+
+- 근거 문서: AGENTS의 산출물 위치 규칙, SA/SD 검토 보고서, 저장소 파일 목록, SA/SD 정적 검증기.
+- 관찰 결과: 실제 파일은 `SA/`, `SD/`, `skills/`에 있고 지침·스킬에는 `artifacts/SA/`, `artifacts/SD/`, `.agents/skills/`가 남아 있다. 수정 전 SA 검증은 137/137 통과했으나 SD는 97개 중 95개만 통과했다. 실패는 SD 검토 보고서의 `../../AGENTS.md`, `../../.agents/skills/sd-structured-chart/SKILL.md` 두 링크다. SA의 원문 요구사항 링크도 현재 폴더 깊이와 맞지 않았다.
+- 결정·변경 이유: 문서 정리 범위에서 기존 폴더를 이동·복제하지 않고 실제 위치를 가리키도록 링크와 실행 명령을 복구한다. 이번 작업의 기존 산출물 읽기·수정 위치 해석을 AGENTS에 명시한다. 새 단계 산출물의 `artifacts/` 저장 지침은 유지하며 향후 이동 시 링크·검증 경로도 함께 갱신해야 한다.
+- 경로 해석: 스킬의 `premilinary_requirements.md`는 `docs/preliminary_requirements.md`, `process_specifications.md`/`Process_Specifications.md`는 `SA/process_specification.md`, `artifacts/SA/dfd_level_4_fsm.md`는 `SA/DFD/dfd_level_4_fsm.md`, `artifacts/SA/Structure_Chart.md`는 `SD/structure_chart.md`를 읽는다. SD 템플릿 실제 이름은 `skills/sd-structured-chart/templates/structured-chart.md`다. 원본 파일의 일괄 이동·이름 변경은 수행하지 않았다.
+- 검증 결과: 수정 전 실패를 위에 보존하고, 수정 후 링크 검사와 SA/SD 재실행 결과를 V-01/V-02/V-03에 기록한다. 기존 검증기 소스와 기대 모델은 수정하지 않는다.
+
+## 향후 커버리지 측정 계약
+
+대상은 승인 설계에 따라 재구현하는 생산 C 코드다. 테스트 코드·테스트 프레임워크·시뮬레이터 UI를 생산 코드 수치에 섞지 않는다. 측정 대상 파일과 제외 파일·사유, 사용 도구/컴파일러 버전·옵션, 실행 명령과 원시 결과를 보고서에 남긴다. 생산 코드 제외는 수치 달성을 위한 수단으로 삼지 말고 근거와 검토 결과를 기록한다.
+
+| 지표 | 보고할 증거 | 통과 기준 | 현재 결과 |
+|---|---|---|---|
+| Statement | 실행된 실행 가능 문장 수 / 전체 실행 가능 문장 수, 소스 위치 대응 | 90% 이상 | 미측정 |
+| Branch | 실행된 분기 결과 수 / 전체 분기 결과 수, 미실행 분기 목록 | 90% 이상 | 미측정 |
+| MC/DC | 각 원자 조건이 결정 결과에 독립적으로 영향을 준다는 테스트 쌍으로 입증한 조건 의무 수 / 전체 조건 의무 수, 결정·조건·테스트 쌍 매핑 | 90% 이상 | 미측정 |
+
+측정 전 각 도구의 집계 단위와 분모가 위 의미에 맞는지 확인한다. MC/DC 방식과 단락 평가 처리, 분모가 0인 경우의 표기·판정 방법도 기록한다. 도구가 내보내는 line/condition/branch 이름만으로 다른 지표의 달성을 추정하지 않는다. 지원하지 않는 지표는 미검증으로 남기고 대체 도구 또는 검토 가능한 증거 방법을 확정한다. 방법 선택·환경 구성은 후속 작업이며 이번에는 수행하지 않았다.
+
+모든 필수 테스트 통과와 세 커버리지 목표 달성은 별도의 조건이다. 수치만으로 요구사항 충족을 주장하지 않는다. 향후 단위 테스트는 요구사항·승인 SA/SD에서 도출하고 Red–Green–Refactor 결과와 요구사항-테스트 연결을 남긴다. 시스템 테스트는 해당 단계 승인 후 실제 C 제어기를 사용하는 웹 시뮬레이터에서 수행한다.
+
+## 검증 기록 — 이번 문서 변경
+
+| ID | 실제 수행 항목 | 결과 및 한계 |
+|---|---|---|
+| V-01 | `python3 SA/validation/validate_sa.py` | 수정 전·후 모두 **137/137 통과, 실패 0**. 구조 점검이며 동작 테스트가 아니다. |
+| V-02 | `python3 SD/validation/validate_sd.py` | 수정 전 95/97 통과, 링크 2개 실패. 수정 후 **100/100 통과, 실패 0**. 준비 문서 링크 3개가 추가되어 점검 수가 증가했다. 호출·문서 추적성 점검이다. |
+| V-03 | 문서 대조, Markdown 로컬 링크 검사, 수정 스킬의 `quick_validate.py`, `git diff --check`, 변경 파일 범위 확인 | 로컬 링크 **79개 통과**, 수정 스킬 **5개 통과**. CRLF를 줄 끝으로 인정한 diff 검사 통과. 변경은 Markdown 22개와 SD 문서 정적 검증 결과 JSON 1개에 한정한다. 생산 코드·검증기 소스·기대 모델 변경 없음. |
+
+V-03 실행 상세: `python3` 인라인 검사에서 AGENTS/README 및 SA·SD·docs·skills 아래 Markdown의 상대 링크를 `pathlib`로 확인했다. 스킬 검증은 `PYTHONPATH=/private/tmp/rvc-doc-validation-deps python3 /Users/yeonzeop/.codex/skills/.system/skill-creator/scripts/quick_validate.py skills/<스킬명>`을 수정한 5개 스킬에 각각 실행했다. 최초에는 `ModuleNotFoundError: yaml`로 실행이 막혔고, 승인된 임시 폴더에 PyYAML 6.0.4를 설치한 뒤 모두 통과했다. 저장소 의존성 파일은 추가하지 않았다. 기본 `git diff --check`는 기존 CRLF 파일의 추가 행을 공백 오류로 표시했다. 기존 줄바꿈을 보존하고 `git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --check`로 재검사하여 통과했다. Git 설정은 변경하지 않았다.
+
+Mermaid 렌더링, C 컴파일, 단위/시스템 테스트, 커버리지 측정은 이번에 수행하지 않았다. 과거 JSON 결과와 승인 기록은 이번 실행의 증거나 신규 구현 승인으로 대신 사용하지 않는다.
+
+## 다음 작업의 선행 조건
+
+1. 내부 TurnComplete 판정과 내부 테스트 경계를 구체화하고 SA/SD 일관성을 검토한다. 외부 완료 입력 추가는 이번 기준과 충돌하므로 대안으로 채택하지 않는다.
+2. 세 커버리지 지표를 실제로 측정할 방법·범위·환경을 검토하고 증거 수집 방법을 정한다.
+3. 개정 SA/SD 및 미정 항목 해결 내용을 사람에게 제시하고 TDD/재구현 착수 승인을 받은 뒤 다음 단계로 진행한다. 이번 문서 커밋은 해당 승인을 뜻하지 않는다.
+
+## 후속 결정 기록 양식
+
+- 결정 ID / 날짜 / 승인 또는 요청 근거:
+- 근거 문서와 해당 절:
+- 관찰 결과(문서 내용, 실행 명령, 실제 출력):
+- 결정·변경 내용과 이유:
+- 영향받는 산출물과 추적 관계:
+- 검증 명령·결과·한계(미실행이면 명시):
+- 미정 사항과 후속 검토/승인 상태:

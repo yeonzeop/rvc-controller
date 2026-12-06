@@ -206,3 +206,9 @@ defined in the implementation and FSM.
   or INCONCLUSIVE and record observations.
 - Every scenario references relevant requirements.
 - Custom maps can be tested and saved.
+
+## RVC Reimplementation Baseline
+
+- Read `docs/reimplementation_preparation.md` before simulator work. Documentation preparation alone does not authorize simulator implementation or system testing.
+- TurnComplete is an internal condition, not an external simulator input. An internal test seam must preserve that system boundary and use the reviewed completion model.
+- Record important decisions with source documents, observations, change reasons, and verification results. Simulator execution does not by itself establish the Statement, Branch, and MC/DC coverage targets (each >= 90%).

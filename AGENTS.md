@@ -119,3 +119,12 @@
 - Measure and report test coverage.
 - Do not proceed when required tests fail.
 - Execute system tests using a web-based RVC simulator.
+
+## Reimplementation Preparation Baseline — 2026-12-06
+
+- The current task is documentation preparation only. Do not start TDD, production implementation, or system testing under this authorization. Historical approvals do not authorize this reimplementation.
+- Keep TurnComplete as an internal condition for reaching the selected 90/180-degree turn target, not an external input. Current Tick remains an external input. Do not invent a turn duration or completion algorithm.
+- Require Statement coverage >= 90%, Branch coverage >= 90%, and MC/DC coverage >= 90%, each independently. Line coverage does not substitute for Statement coverage; Branch coverage does not substitute for MC/DC.
+- For every important decision, record source documents, observations, the decision/change and its reason, and verification commands/results/limitations in [the preparation record](docs/reimplementation_preparation.md). Record unexecuted verification explicitly.
+- Existing artifacts are in `SA/` and `SD/`, and repository skills are in `skills/`. For this preparation task, edit these existing artifacts in place; do not move or duplicate them. Existing skill references to `artifacts/SA/`, `artifacts/SD/`, or `.agents/skills/` resolve to those current locations when reading them. The output locations specified above remain the policy for newly generated phase artifacts; any future migration must update references and validation together.
+- The primary source is `docs/preliminary_requirements.md`; apply `SA/requirements_clarifications.md` with it. Read the preparation record before resuming reimplementation.

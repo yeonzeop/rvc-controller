@@ -1,7 +1,7 @@
 # System Context Diagram — RVC Controller
 
 상태: 2026-11-15 승인본에 2026-11-20 사용자 요청으로 Current Tick 입력 반영.
-근거: [preliminary_requirements.md](../../docs/preliminary_requirements.md), [Event List](event_list.md).
+근거: [preliminary_requirements.md](../docs/preliminary_requirements.md), [Event List](event_list.md).
 
 ## 시스템 경계
 
@@ -54,3 +54,7 @@ R1–R7은 [Event List](event_list.md), 현재 확정 규칙은 [Q1–Q8 보완 
 ## 변경 범위
 
 2026-11-27 사용자 요청으로 하위 DFD·FSM·Data Dictionary·Process Specifications 및 SD의 Current Tick 경계와 인터페이스를 동기화했다. 검증 범위와 결과는 SA/SD 검토 보고서에 기록한다.
+
+## 재구현 준비 확인 — 2026-12-06
+
+TurnComplete는 Controller 내부의 회전 목표 달성 조건이다. 이동 구동부의 완료 회신이나 여섯 번째 외부 입력을 추가하지 않는다. 네 센서와 Current Tick의 5개 입력, Direction과 Clean의 2개 출력을 유지한다. 결정 근거와 검증 결과는 [재구현 준비 기록](../docs/reimplementation_preparation.md)을 참조한다.

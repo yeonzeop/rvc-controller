@@ -51,7 +51,7 @@ and caller-callee relationships.
 1. Build the project using CMake and GCC.
 2. Execute GoogleTest through CTest.
 3. Fix implementation defects.
-4. Measure line and branch coverage.
+4. Measure Statement, Branch, and MC/DC coverage; require each to be >= 90%. Follow the measurement and evidence rules in `skills/impl-tdd-development/SKILL.md`.
 5. Verify that the implemented call hierarchy
    matches the approved Structure Chart.
 6. Verify that Controller behavior matches the FSM.
@@ -86,6 +86,12 @@ and caller-callee relationships.
 - Module interfaces match the approved design.
 - Caller-callee relationships match the Structure Chart.
 - Unit tests pass.
-- Test coverage is reported.
+- Statement, Branch, and MC/DC coverage are each >= 90%, with measurement evidence.
 - Controller behavior is consistent with the FSM.
 - SD-to-Implementation traceability is maintained.
+
+## Reimplementation Baseline
+
+- Read `docs/reimplementation_preparation.md` before implementation. Keep TurnComplete as an internal condition, not an external API or simulator input.
+- Resolve the internal completion mechanism in reviewed design before implementing it; do not assume a fixed turn duration.
+- Record important decisions with source documents, observations, change reasons, and verification results. A documentation-only task does not authorize production code changes.

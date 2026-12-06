@@ -27,4 +27,4 @@ flowchart LR
 
 ## 2026-11-15 의미 정제
 
-기존 흐름 이름을 유지하고 Current Tick을 부모와 자식 경계에 함께 추가했다. 센서는 같은 묶음의 Boolean이며, Direction/Motion Intent의 Backward를 TurnAround(제자리 180도)로 대체한다. 회전 완료 후 전방을 재확인한다. Clean의 Boost는 흡입만 강화하고 물걸레는 정상 동작한다. Current Tick은 시간 제공부의 외부 데이터 입력이다. BoostExpired는 이 값과 내부 시작 시각의 차로 계산한다. 각도 완료는 기존 추상 조건으로 유지하며 이번 변경에서 새 완료 입력을 추가하지 않는다.
+기존 흐름 이름을 유지하고 Current Tick을 부모와 자식 경계에 함께 추가했다. 센서는 같은 묶음의 Boolean이며, Direction/Motion Intent의 Backward를 TurnAround(제자리 180도)로 대체한다. 회전 완료 후 전방을 재확인한다. Clean의 Boost는 흡입만 강화하고 물걸레는 정상 동작한다. Current Tick은 시간 제공부의 외부 데이터 입력이다. BoostExpired는 이 값과 내부 시작 시각의 차로 계산한다. TurnComplete는 회전 목표 각도 달성에 대한 내부 조건으로 유지하며 외부 완료 입력을 추가하지 않는다(2026-12-06 확인).

@@ -1,7 +1,7 @@
 # Event List — RVC Controller
 
 상태: 2026-11-15 승인본에 2026-11-20 사용자 요청으로 Current Tick 입력 반영. 범위: 자동 청소 Controller의 시스템 경계 입력과 출력.
-근거: [preliminary_requirements.md](../../docs/preliminary_requirements.md). 아래 R1–R7은 원문의 문장 순서에 부여한 추적용 식별자이며, 새로운 요구사항이 아니다.
+근거: [preliminary_requirements.md](../docs/preliminary_requirements.md). 아래 R1–R7은 원문의 문장 순서에 부여한 추적용 식별자이며, 새로운 요구사항이 아니다.
 
 ## 요구사항 참조
 
@@ -33,6 +33,6 @@
 
 Clean은 흡입과 물걸레를 함께 시작·중단한다. Boost는 흡입만 3 Tick 강화하며 물걸레는 정상 동작한다. 강화 중 먼지는 재판단하지 않는다. 회피 후 Normal로 복귀해 먼지를 다시 평가한다. 기본 상태는 Normal이고 시작부터 전방이 막히면 회전한다.
 
-시간 관련 내부 조건은 BoostExpired(3 Tick 경과), 동작 완료 조건은 TurnComplete(선택한 90도/180도 회전 완료)다. BoostExpired 자체는 외부 입력이 아니라 Current Tick으로 계산하는 내부 조건이다. TurnComplete의 경계 표현은 이번 변경에 포함하지 않는다. Tick의 실제 시간 및 회전 HW 제어는 범위 밖이다.
+시간 관련 내부 조건은 BoostExpired(3 Tick 경과), 동작 완료 조건은 TurnComplete(선택한 90도/180도 회전 완료)다. BoostExpired 자체는 외부 입력이 아니라 Current Tick으로 계산하는 내부 조건이다. 2026-12-06 사용자 지시에 따라 TurnComplete는 내부 조건으로 유지하며 외부 입력 이벤트로 추가하지 않는다. Tick의 실제 시간 및 회전 HW 제어는 범위 밖이다.
 
 원문 R4의 후방 이동은 사용자의 Q3 추가 확인으로 대체되었다. 위 R1–R7 표는 원문 추적용 요약이며 현재 동작 규칙은 보완 기록을 함께 읽어야 한다. 사용자 시작·정지, 충전, 도킹은 추가하지 않는다.

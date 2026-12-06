@@ -141,3 +141,9 @@ For each module:
 - Module interfaces and responsibilities are defined.
 - SA-to-SD traceability is maintained.
 - Design consistency is validated.
+
+## RVC Reimplementation Baseline
+
+- Preserve TurnComplete as an internal condition. A module argument or return field carrying it does not make it an external input.
+- Do not infer a turn duration or completion algorithm from Current Tick; record unresolved internal completion design before implementation.
+- Read `docs/reimplementation_preparation.md` and record important decisions with source documents, observations, change reasons, and verification results.

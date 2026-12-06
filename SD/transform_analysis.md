@@ -29,7 +29,7 @@ Current Tick 취득은 2/2.2/2.2.1에 도달하는 별도 외부 입력 경계�
 | 2 | 자동 청소 동작 결정 | Obstacle Status, Dust Status, Current Tick | Motion Intent, Cleaning Intent |
 | 2.1 | 장애물 상황 평가 | Obstacle Status | Obstacle Situation |
 | 2.2 | 동작 계획 수립 | Obstacle Situation, Dust Status, Current Tick | Motion Intent, Cleaning Intent |
-| 2.2.1 | Controller | Obstacle Situation, Dust Status, Current Tick; 회전 완료 추상 조건 | Action Plan |
+| 2.2.1 | Controller | Obstacle Situation, Dust Status, Current Tick; 내부 TurnComplete 조건(경계 입력 아님) | Action Plan |
 
 2.1은 감지값을 회피 판단 조건으로 바꾸므로 중앙 변환에 속한다. 2.2.1은 Normal/Boost/Turning 상태와 3 Tick 기간, 회전 목표를 소유한다. 상위 2와 2.2는 기능 집합이며 별도의 무의미한 중계 함수를 강제하지 않는다.
 
@@ -50,7 +50,7 @@ Current Tick 취득은 2/2.2/2.2.1에 도달하는 별도 외부 입력 경계�
 - Central → Efferent: `Action Plan` (Control). 2.2.1 → 2.2.2에서 정책이 완료되며 이후에는 상태 전이나 방향 재선택을 하지 않는다.
 - Efferent 내부: `Motion Intent`, `Cleaning Intent` (Control), 최종 외부 출력 `Direction`, `Clean` (Control).
 - Process 0은 세 영역 전체를 묶는 시스템 책임으로 Main/Controller의 실행 조정에 대응한다. 특정 변환 영역 하나에 배정하지 않는다.
-- 외부 시간 제공부의 `Current Tick` (Data)은 입력 취득 포트 ReadProgress를 통해 중앙 변환에 전달된다. DFD에서는 0 → 2 → 2.2 → 2.2.1의 경계로 보존하며 센서 해석 프로세스 1을 거치지 않는다. 시간 취득은 Afferent 책임이고 경과 계산·만료 판단은 Central 책임이다. TurnComplete는 기존 회전 완료 추상화로 유지하며 이번 변경에서 완료 센서를 추가하지 않는다.
+- 외부 시간 제공부의 `Current Tick` (Data)은 입력 취득 포트 ReadProgress를 통해 중앙 변환에 전달된다. DFD에서는 0 → 2 → 2.2 → 2.2.1의 경계로 보존하며 센서 해석 프로세스 1을 거치지 않는다. 시간 취득은 Afferent 책임이고 경과 계산·만료 판단은 Central 책임이다. TurnComplete는 Central 내부 조건이다. ReadProgress가 전달하는 완료 정보는 외부 취득 흐름이 아니며 완료 센서나 외부 회신을 추가하지 않는다(2026-12-06 확인).
 
 ## 4. Transform Analysis Diagram
 
@@ -86,3 +86,7 @@ flowchart LR
 Main이 반복 실행을 담당하고 Controller를 호출한다. Controller가 입력 수집, 상황 판단, FSM 갱신, 계획 분리, 출력을 순서대로 호출한다. 입력 함수가 FSM 또는 출력 함수를 직접 호출하지 않는다. 정책 함수는 HW를 호출하지 않는다.
 
 90도 및 180도 회전 완료는 목표 각도 달성을 뜻한다. 회전 시간을 1 Tick 등으로 가정하지 않는다. Tick의 실제 주기와 회전 HW 방식은 R6 범위 밖이다. 후방 이동, 180도 회전 후 무조건 추가 90도 회전, 충전·도킹·지도·사용자 조작은 도입하지 않는다. 180도 회전의 시계/반시계 방향도 강제하지 않는다.
+
+## 6. 재구현 준비 보완 — 2026-12-06
+
+ReadProgress는 외부 Current Tick 취득과 내부 TurnComplete 조건 전달을 구별하는 보조 함수다. 후자는 새 Afferent 경계가 아니다. 내부 완료 판정의 구체적 방법은 아직 정의되지 않았으며, 이 문서는 고정 회전 시간이나 완료 알고리즘을 확정하지 않는다. [재구현 준비 기록](../docs/reimplementation_preparation.md)의 미정 항목을 해결하고 개정 SA/SD 검토 및 구현 승인을 받은 뒤 TDD를 진행한다.

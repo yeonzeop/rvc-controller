@@ -123,3 +123,8 @@ the Controller as an FSM at Level 4.
 - artifacts/SA/DFD/dfd_level_2.md
 - artifacts/SA/DFD/dfd_level_3.md
 - artifacts/SA/DFD/dfd_level_4_fsm.md
+
+## RVC Reimplementation Baseline
+
+- Keep TurnComplete as the internal target-angle completion condition; do not add it to external DFD inputs. Current Tick remains external.
+- Read `docs/reimplementation_preparation.md` for current decisions and unresolved design details. Record important decisions with source documents, observations, change reasons, and verification results.

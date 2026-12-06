@@ -77,7 +77,7 @@ flowchart TB
 |---|---|---|
 | Main | C 진입점 및 평가 반복. 정책·센서값·상태에 직접 접근하지 않음 | Controller |
 | Controller | 초기 Normal 설정, 비공개 상태 소유, 호출 순서 및 최종 출력 조정 | ReadProgress, ReadSensors, EvaluateSituation, AdvanceFSM, SplitPlan, WriteOutputs |
-| ReadProgress | 시간 제공부의 Current Tick과 기존 회전 완료 조건을 실행 환경에서 취득 | 없음 |
+| ReadProgress | 외부 Current Tick 취득 및 내부 TurnComplete 조건 전달. 완료 판정의 구체적 방법은 미정 | 없음 |
 | ReadSensors | 동일 묶음 수집과 두 입력 해석 결과 결합 | AcquireSnapshot, InterpretObstacle, InterpretDust |
 | AcquireSnapshot | 네 Boolean을 하나의 일관된 값 객체로 취득하는 추상 입력 경계 | 없음 |
 | InterpretObstacle | snapshot의 front/left/right 의미 해석 | 없음 |
@@ -90,7 +90,7 @@ flowchart TB
 | SendDirection | 전진/회전 추상 명령 전달. 회전 시작과 진행 유지 구분 | 없음 |
 | SendClean | 흡입·물걸레의 정상/중단/강화 의미를 추상 출력에 전달 | 없음 |
 
-AcquireSnapshot, ReadProgress, SendDirection, SendClean은 HW 상세를 숨기는 말단 포트 함수다. 시스템 테스트에서는 같은 계약을 simulator에 연결할 수 있다. 포트 안의 물리 드라이버는 R6에 따라 이 설계의 호출 계층/구현 범위 밖이다. 포트가 다른 업무 모듈을 호출하는 우회 경로는 없다.
+AcquireSnapshot, SendDirection, SendClean은 HW 상세를 숨기는 말단 포트 함수다. ReadProgress는 Current Tick의 외부 취득과 내부 TurnComplete 조건 전달을 담당하는 보조 함수이며, 회전 완료를 받는 외부 포트가 아니다. 시스템 테스트에서는 같은 계약을 simulator에 연결할 수 있다. 포트 안의 물리 드라이버는 R6에 따라 이 설계의 호출 계층/구현 범위 밖이다. 포트가 다른 업무 모듈을 호출하는 우회 경로는 없다.
 
 ## 5. Module Interfaces
 
@@ -107,13 +107,13 @@ AcquireSnapshot, ReadProgress, SendDirection, SendClean은 HW 상세를 숨기�
 | CleanMode | Normal, Off, Boost | Normal=흡입 정상+물걸레 켬, Off=둘 다 끔, Boost=흡입 강화+물걸레 정상 |
 | ActionPlan | motion: Direction, cleaning: CleanMode | SA의 Action Plan 그대로 |
 | Intents | motion: Direction, cleaning: CleanMode | SplitPlan의 두 출력 묶음 |
-| Progress | now_tick: uint64_t, turn_complete: bool | now_tick은 외부 Current Tick 데이터, turn_complete는 기존 회전 완료 제어 정보. 호출 횟수가 아님 |
+| Progress | now_tick: uint64_t, turn_complete: bool | now_tick은 외부 Current Tick 데이터, turn_complete는 내부 TurnComplete 제어 정보이며 외부 입력 필드가 아님. 호출 횟수가 아님 |
 | Decision | plan: ActionPlan, begin_turn: bool | begin_turn은 새 회전 호출을 구분하는 SD 내부 제어 정보 |
 | ControllerContext | state: Normal/Boost/Turning, active_direction, boost_started_tick | Controller 내부 전용. 다른 입출력 모듈에는 공개하지 않음 |
 
 Direction, CleanMode, FSM 상태는 각각 다른 enum 타입으로 구분한다. enum의 숫자 인코딩은 동작 의미가 아니므로 구현 시 일관되게 정의한다. 센서는 `<stdbool.h>`, 논리 시각은 `<stdint.h>`의 C11 타입을 사용하도록 설계한다. uint64_t tick은 운영 구간 내 wrap 없이 비감소하는 포트 계약으로 두고, 초 단위 주기는 정하지 않는다.
 
-Progress.now_tick은 SA의 외부 데이터 흐름 Current Tick을 C11 uint64_t로 구체화한 것이다. ReadProgress → Controller → AdvanceFSM 경로에서 동일한 값으로 전달한다. Progress.turn_complete는 기존 회전 완료 추상화의 제어 정보이며 Current Tick과 구분한다. begin_turn은 SA의 “새 회전 시작”과 “회전 계속”의 구분을 보존하며 ActionPlan의 방향 값에 새로운 기능을 추가하지 않는다.
+Progress.now_tick은 SA의 외부 데이터 흐름 Current Tick을 C11 uint64_t로 구체화한 것이다. ReadProgress → Controller → AdvanceFSM 경로에서 동일한 값으로 전달한다. Progress.turn_complete는 내부 TurnComplete 조건의 모듈 간 전달 값이다. 외부 API/센서/시뮬레이터 입력으로 받지 않으며 외부 Current Tick과 구분한다. 내부 판정 방법은 아직 미정이므로 이 필드의 존재가 완료 알고리즘의 확정을 뜻하지 않는다. begin_turn은 SA의 “새 회전 시작”과 “회전 계속”의 구분을 보존하며 ActionPlan의 방향 값에 새로운 기능을 추가하지 않는다.
 
 ### 호출별 인터페이스
 
@@ -123,7 +123,7 @@ Progress.now_tick은 SA의 외부 데이터 흐름 Current Tick을 C11 uint64_t�
 |---|---|---|---|---|
 | 실행 환경 | Main | 없음 (`int main(void)`) | C 진입점 반환형 int; 업무 종료 동작 미정의 | 자동 청소 실행 루프 |
 | Main | Controller | 없음 (`void rvc_controller_cycle(void)`) | void; 최종 출력 전달 부작용 | 최초 호출에서 Normal 초기화; 이후 context 보존 |
-| Controller | ReadProgress | turning: bool, active_direction: Direction | Progress; now_tick = Current Tick (Data) | turning=false이면 turn_complete 무시. 현재 진행 중인 회전만 완료 판정 |
+| Controller | ReadProgress | turning: bool, active_direction: Direction | Progress; now_tick = Current Tick (Data) | turning=false이면 내부 turn_complete 무시. 현재 진행 중인 회전만 완료 판정; 외부 완료 입력 없음 |
 | Controller | ReadSensors | 없음 | SensorData | Turning 완료 전에는 호출하지 않음 |
 | ReadSensors | AcquireSnapshot | 없음 | SensorSnapshot | 한 번에 묶음 취득; 값을 각각 다른 시각에 재독출하지 않음 |
 | ReadSensors | InterpretObstacle | const SensorSnapshot& | ObstacleStatus | 없음 |
@@ -162,7 +162,7 @@ Progress.now_tick은 SA의 외부 데이터 흐름 Current Tick을 C11 uint64_t�
 ### 평가 주기
 
 1. Controller는 최초 호출에 context를 Normal로 설정한다. 초기 출력은 아직 보내지 않는다.
-2. ReadProgress로 외부 Current Tick을 Progress.now_tick에 취득하고 기존 회전의 완료 조건을 읽는다. 처음 또는 Normal/Boost에서는 완료 조건을 무시한다.
+2. ReadProgress로 외부 Current Tick을 Progress.now_tick에 취득하고 진행 중인 회전의 내부 TurnComplete 조건을 전달받는다. 외부 완료 신호를 읽는 단계가 아니다. 처음 또는 Normal/Boost에서는 완료 조건을 무시한다.
 3. Turning이고 미완료면 센서 수집·상황 평가를 건너뛴다. 그 밖에는 ReadSensors를 한 번 호출해 최신 묶음을 얻고 EvaluateSituation을 호출한다. 완료 판단 뒤에 새 snapshot을 얻으므로 회전 시작 당시 값을 재사용하지 않는다.
 4. AdvanceFSM으로 최종 Decision을 만든다. Turning 미완료에서만 Evaluation=null이 허용된다. 다른 경우 유효한 Evaluation이 필수다.
 5. SplitPlan을 호출한 뒤 WriteOutputs에 Intents와 begin_turn을 전달한다.
@@ -191,7 +191,7 @@ Normal 복귀 재평가는 AdvanceFSM 내부의 유한한 순서 처리이며 �
 - cleaning=Normal/Boost이면 SendDirection(Forward,false) → SendClean 순서로 최종 전진·청소 의도를 전달한다. 앞이 막혔던 중간 Normal 상태를 출력하지 않는다.
 - begin_turn=true인 회전 명령은 현재 완료 표시를 소비/해제하고 새 90도/180도 동작을 시작한다. 같은 Direction으로 다시 회전해도 새 동작으로 구분된다.
 - begin_turn=false인 회전 명령은 기존 회전을 유지하며 각도 누적이나 완료 상태를 초기화하지 않는다. 이를 통해 반복 평가가 회전을 끝없이 재시작하는 문제를 막는다.
-- ReadProgress의 turn_complete는 현재 회전과 대응해야 한다. 이전 동작의 완료 표시를 다음 회전의 완료로 재사용하지 않는 것은 포트 계약이다. 물리 검출 방식은 정하지 않는다.
+- ReadProgress의 turn_complete는 현재 회전과 대응해야 한다. 이전 동작의 완료 표시를 다음 회전의 완료로 재사용하지 않는 것은 내부 회전 생명주기 계약이다. 물리 검출 방식은 정하지 않는다.
 - 180도 회전 후에는 전방을 재평가한다. 추가 90도 회전은 새 장애물 조건이 성립할 때만 시작한다.
 
 ## 8. Design Validation
@@ -211,3 +211,9 @@ Normal 복귀 재평가는 AdvanceFSM 내부의 유한한 순서 처리이며 �
 | Clock → Current Tick → 0 / 2 / 2.2 / 2.2.1 | ReadProgress 반환 Progress.now_tick → Controller → AdvanceFSM 인수 | Boost 진입 시 boost_started_tick 저장; now_tick - boost_started_tick >= 3 판단 |
 
 Current Tick은 Boolean 센서 묶음에 추가되는 다섯 번째 센서가 아니다. 같은 평가 안에서 시각을 재취득하거나 증가시키지 않는다. 동일 Tick의 반복 호출은 경과를 늘리지 않으며 Tick 값이 건너뛰어도 차이가 3 이상이면 만료 조건을 만족한다. 장애물 우선순위와 회피 시 기존 강화 취소는 유지한다. 14개 모듈과 호출 계층은 변경하지 않는다.
+
+## 10. 재구현 준비 기준 — 2026-12-06
+
+이번 보완은 TurnComplete의 내부 조건 분류를 명확히 한다. 14개 모듈의 호출 계층과 Progress의 모듈 간 전달 형태는 유지하며 외부 완료 입력은 추가하지 않는다. ReadProgress의 내부 완료 판정 방법 및 검증 가능한 내부 테스트 경계는 구현 전에 구체화하고 검토해야 한다. 90도/180도 회전에 필요한 Tick 수는 확정하지 않는다.
+
+향후 구현은 Statement >= 90%, Branch >= 90%, MC/DC >= 90%를 각각 충족해야 한다. 측정 방법·범위와 결정별 근거/관찰/이유/검증 기록은 [재구현 준비 기록](../docs/reimplementation_preparation.md)을 따른다. 이번 요청은 문서 정리만 허용하며 과거 승인을 재구현 착수 승인으로 간주하지 않는다.

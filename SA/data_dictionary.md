@@ -110,3 +110,7 @@
 Action Plan은 Level 3과 FSM에서 같은 이동/청소 의도 묶음이다. 기존 Backward 의미는 Q3 추가 확인으로 폐기되었고 모든 현재 Direction/Motion Intent 정의는 TurnAround를 사용한다. 원래의 정의 이력은 2026-11-13 검토 및 보완 기록으로 추적한다.
 
 Current Tick의 소비자는 Level 0의 0 → Level 1의 2 → Level 2의 2.2 → Level 3/4의 2.2.1이다. boost_started_tick은 Boost 진입 시 저장하는 내부 시각이며, 같은 Tick에서 여러 번 평가해도 경과 시간이 증가하지 않는다.
+
+## 재구현 준비 확인 — 2026-12-06
+
+TurnComplete의 `Internal condition` 분류를 유지한다. SD의 Progress.turn_complete는 이 내부 조건을 모듈 간에 전달하는 표현이며 외부 입력 데이터가 아니다. 내부 판정 방법은 미정이고 Current Tick만으로 회전 완료를 계산할 수 있다고 가정하지 않는다.

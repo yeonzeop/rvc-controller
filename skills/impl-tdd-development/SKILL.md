@@ -50,15 +50,23 @@ description: Perform requirement-driven TDD for RVC.
 9. Repeat until required behavior is implemented.
 
 ## Test Coverage
-- Measure line coverage.
-- Measure branch coverage.
+- Require Statement coverage >= 90%, Branch coverage >= 90%, and MC/DC coverage >= 90%, each independently.
+- Line coverage is supplementary and does not establish Statement coverage. Branch coverage does not establish MC/DC.
+- Record the measured production-code scope, exclusions, numerator/denominator, tool versions/options, and raw evidence for each metric. If a metric cannot be measured, report it as unverified and do not claim the coverage gate passed.
+- For MC/DC, retain condition independence pairs and decision outcomes linked to tests.
 - Identify uncovered code.
 - Add tests for missing behaviors.
 - Generate a coverage report.
 
 ## Completion Criteria
 - All required tests pass.
-- Test coverage is reported.
+- Statement, Branch, and MC/DC coverage are each >= 90%, with measurement evidence.
 - Every requirement has corresponding
   verification evidence.
 - Human approval is obtained.
+
+## Reimplementation Preparation
+
+- Read `docs/reimplementation_preparation.md` and the current requirements clarifications before designing tests. Documentation-only requests do not authorize starting the TDD workflow.
+- Keep TurnComplete internal. Test seams must not turn it into a public input; resolve the internal completion mechanism through reviewed design first.
+- Record important decisions with sources, observations, reasons, and executed verification results/limitations in the preparation record.

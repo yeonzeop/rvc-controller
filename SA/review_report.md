@@ -1,13 +1,13 @@
 # SA 검토 보고서
 
-현재 개정: 2026-11-27 Current Tick 동기화. 아래 기존 승인은 과거 버전의 이력이다.
+현재 개정: 2026-12-06 재구현 준비 문서 정리. TurnComplete는 내부 조건으로 유지한다. 아래 기존 승인은 과거 버전의 이력이며 재구현 착수 승인이 아니다.
 
 작성일: 2026-11-13 / 갱신일: 2026-11-15 (Asia/Seoul)  
-상태: **SA 승인 완료 (2026-11-15)**. 사용자가 갱신된 SA 승인 및 SD 진행 질문에 “네.”로 응답했다. 승인 범위는 Q1–Q8과 Q3 추가 확인을 반영한 현재 SA 산출물이다. SD 진행이 승인되었으며 TDD 승인은 포함하지 않는다.
+과거 상태: **SA 승인 완료 (2026-11-15)**. 사용자가 갱신된 SA 승인 및 SD 진행 질문에 “네.”로 응답했다. 승인 범위는 Q1–Q8과 Q3 추가 확인을 반영한 당시 SA 산출물이다. SD 진행이 승인되었으며 TDD 승인은 포함하지 않는다.
 
 ## 적용 기준과 산출물
 
-요구사항 원본: [preliminary_requirements.md](../../docs/preliminary_requirements.md). 원문을 변경하지 않았다. 현재 규칙은 [요구사항 보완 기록](requirements_clarifications.md)을 함께 적용한다. 특히 원문 R4의 후방 이동은 사용자 확인에 따라 제자리 180도 회전으로 대체했다. R1–R7은 [Event List](event_list.md)의 문장 순서 기반 추적 식별자다.
+요구사항 원본: [preliminary_requirements.md](../docs/preliminary_requirements.md). 원문을 변경하지 않았다. 현재 규칙은 [요구사항 보완 기록](requirements_clarifications.md)을 함께 적용한다. 특히 원문 R4의 후방 이동은 사용자 확인에 따라 제자리 180도 회전으로 대체했다. R1–R7은 [Event List](event_list.md)의 문장 순서 기반 추적 식별자다.
 
 수정된 `sa-event-list`, `sa-context-diagram`, `sa-dfd`, `sa-data-dictionary`, `sa-process-specification` 스킬과 각 템플릿을 적용했다. 현재는 Current Tick/시간 제공부를 포함하여 Event List의 경계 이벤트 7개와 Context의 외부 엔터티 7개를 정의한다. 데이터 사전을 초기화한 후 Level 0 → 사전/명세 갱신 → Level 1 → 갱신 → Level 2 → 갱신 → Level 3 → 갱신 → FSM 순서로 작성했다. 기존 정의와 상위 프로세스 명세를 보존했다.
 
@@ -69,7 +69,7 @@
 
 ## 수행한 검증과 한계
 
-실행 명령: `python3 artifacts/SA/validation/validate_sa.py`
+현재 저장소의 실행 명령: `python3 SA/validation/validate_sa.py`
 
 - 실제 실행 결과: **137개 정적 구조 점검 통과, 실패 0개** (2026-11-27 Current Tick 경계·FSM 시간 계산 점검 포함).
 - 점검 범위: 실제 DFD 흐름·데이터/제어 분류, Context/Event List 일치, 부모별 경계 상대 노드를 포함한 balancing, 12개 프로세스의 이름·부모·명세 입출력, 단계별 사전 정의, FSM의 상태 참조 및 구문상 도달 경로.
@@ -81,13 +81,19 @@
 
 2026-11-27 요청은 SA/SD의 Current Tick 불일치 정리까지를 허용한다. 이번 개정에서 새 구현이나 TDD는 시작하지 않았다. 아래는 이전 버전의 승인 이력이며 개정본에 대한 신규 구현 승인으로 간주하지 않는다.
 
-단계 승인 근거: [AGENTS.md](../../AGENTS.md)의 “Present the completed SA artifacts for human approval before proceeding to SD.” 및 [SD 스킬](../../.agents/skills/sd-structured-chart/SKILL.md)의 “Use approved SA artifacts as the design basis.” 2026-11-15 갱신된 SA를 제시한 뒤 사용자의 명시적 “네.” 응답으로 이 승인 조건을 충족했다.
+단계 승인 근거: [AGENTS.md](../AGENTS.md)의 “Present the completed SA artifacts for human approval before proceeding to SD.” 및 [SD 스킬](../skills/sd-structured-chart/SKILL.md)의 “Use approved SA artifacts as the design basis.” 2026-11-15 갱신된 SA를 제시한 뒤 사용자의 명시적 “네.” 응답으로 이 승인 조건을 충족했다.
 
-스킬 경로 표기 참고: 일부 입력 목록의 `premilinary_requirements.md`는 실제 `docs/preliminary_requirements.md`로 해석했고, SD 입력의 `process_specifications.md`는 SA 스킬 출력인 `process_specification.md`를 사용해야 한다. SD 스킬이 참조하는 `templates/structure-chart.md` 대신 실제 파일은 `templates/structured-chart.md`다. 스킬 원본은 변경하지 않았다.
+스킬 경로 표기 참고: 일부 입력 목록의 `premilinary_requirements.md`는 실제 `docs/preliminary_requirements.md`로 해석했고, SD 입력의 `process_specifications.md`는 SA 스킬 출력인 `process_specification.md`를 사용해야 한다. SD 스킬이 참조하는 `templates/structure-chart.md` 대신 실제 파일은 `templates/structured-chart.md`다. 2026-11-27 당시 스킬 원본은 변경하지 않았다. 2026-12-06에는 아래 준비 기준에 해당하는 스킬을 보완했다.
 
 
 ## Current Tick 개정 — 2026-11-27
 
 현재 개정본은 사용자 요청에 따라 Context의 Current Tick을 DFD 0의 0, DFD 1의 2, DFD 2의 2.2, DFD 3/FSM의 2.2.1로 전달한다. 네 센서 묶음은 그대로 유지한다. Boost 진입 시 시작 Tick을 저장하고 외부 현재 Tick과의 차로 3 Tick 만료를 계산한다. 하위 레벨의 입출력, 사전 및 명세도 함께 갱신했다.
 
-이번 검증은 Current Tick 동기화와 문서 구조에 한정한다. TurnComplete의 외부 경계 표현은 이번 요청에 포함하지 않고 기존 추상 조건으로 보존했다. 이는 모든 외부 인터페이스 정합성에 대한 포괄적 검증 완료 선언이 아니다.
+이번 검증은 Current Tick 동기화와 문서 구조에 한정한다. 당시에는 TurnComplete의 경계 결정을 유보하고 기존 추상 조건으로 보존했다. 2026-12-06 준비 기준에서는 내부 조건으로 유지한다고 명시했다. 이는 모든 외부 인터페이스 정합성에 대한 포괄적 검증 완료 선언이 아니다.
+
+## 재구현 준비 개정 — 2026-12-06
+
+TurnComplete의 내부 조건 분류를 요구사항 보완 기록·Event List·Context·DFD·FSM·사전·프로세스 명세에서 일치시켰다. 새 외부 입력이나 완료 알고리즘은 추가하지 않았다. 외부 경계 5개 입력/2개 출력과 12개 프로세스는 유지한다. Statement, Branch, MC/DC 각각 90% 이상 및 중요한 결정의 증거 기록 기준을 보완 요구사항과 저장소 지침에 반영했다.
+
+근거 문서, 관찰 결과, 변경 이유와 이번 실행 결과는 [재구현 준비 기록](../docs/reimplementation_preparation.md)의 D-01~D-04 및 V-01~V-03에 기록한다. 이는 문서 검토이며 구현·실행 테스트·커버리지 달성을 의미하지 않는다.
