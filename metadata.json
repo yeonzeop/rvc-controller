@@ -1,0 +1,48 @@
+{
+  "cli_version": "0.13.6",
+  "checkpoint_id": "01M9720F63ZVZGMM5GZD7R7D9T",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "CMakeLists.txt",
+    "src/controller.c",
+    "src/main.c",
+    "src/outputs.c",
+    "src/ports.c",
+    "tests/fake_platform.cpp",
+    "tests/fake_platform.h",
+    "tests/integration_test.cpp",
+    "tests/main_test.cpp"
+  ],
+  "sessions": [
+    {
+      "metadata": "/0/metadata.json",
+      "transcript": "/0/full.jsonl",
+      "compact_transcript": "/0/transcript.jsonl",
+      "content_hash": "/0/content_hash.txt",
+      "prompt": ""
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 3153,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 330112,
+    "output_tokens": 6942,
+    "api_call_count": 5
+  },
+  "redaction": {
+    "replacements": 0,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 0,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
