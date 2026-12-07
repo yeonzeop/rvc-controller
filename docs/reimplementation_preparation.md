@@ -121,3 +121,16 @@ Mermaid 렌더링, C 컴파일, 단위/시스템 테스트, 커버리지 측정�
 - 실행: RED 통합 테스트 신규 13개 모두 실패 후 GREEN 전체 34개 통과. Main RED 1개 실패 후 GREEN 전체 35개 통과. `cmake --build build -j 4`, `ctest --test-dir build --output-on-failure` 및 evidence/{red,green}-{integration,main}*.log 참조.
 - 검토/리팩터: 완료 비교를 명시적 if로 표현하여 목표 도달 여부의 양쪽 결과를 계측하고 미완료 기본값을 유지했다. 전체 회귀를 재실행했다. 생산 C 소스에 테스트용 상태 초기화/완료 주입 API는 없다.
 - 한계: 제공 빌드 산출물은 controller 정적 라이브러리와 실제 main 진입점 object다. 실행 가능한 HW 제품에는 내부 backend 구현이 필요하다. 단위 통합 테스트는 웹 기반 시스템 테스트를 대신하지 않는다.
+
+### D-09 — 세 지표의 독립 측정과 검증 도구
+
+- 근거: D-02의 측정 계약, impl-tdd-development/C 구현 스킬, 사용자 각 90% 지시.
+- 관찰: GCC는 line/branch/condition outcomes를 제공하지만 line 분모는 Statement 분모가 아니며, Boolean 초기화의 단일 비교는 CFG 조건 의무에 나오지 않는다.
+- 결정: Clang AST에서 생산 구문 분모를 별도 구성하고 고유 소스 행을 GCC 실행 횟수와 연결한다. masking MC/DC는 실제 결정/조건 벡터의 독립 실행 쌍을 별도 보존하고 GCC의 기본 MC/DC 결과와 함께 대조한다. 컴파일러 CFG에 나타나지 않은 turning 비교 초기화까지 포함한다. 지원하지 않는 구문·매핑·논리식은 성공으로 추정하지 않고 실패한다. 구체적 정의/제외/도구 옵션은 artifacts/Implementation/test_report.md에 기록한다.
+- 도구 보완: 첫 AST 실행은 stdbool.h의 bool 매크로 expansion 위치를 처리하지 못해 실패했다(evidence/coverage-tool-initial-failure.log). expansionLoc을 사용하도록 수정했다. 호출 관계 검사에서는 for(;;)의 빈 AST 슬롯에 kind가 없어 최초 실패했으며 빈 슬롯을 건너뛰도록 수정했다. 해당 실패는 제품 테스트 실패가 아니다. MC/DC 쌍 선택기의 긍정/부정/마스킹 경계를 별도 Python 테스트 8개로 검증했다.
+- 실행: coverage.py의 깨끗한 gcda 재측정에서 Statement 61/61, Branch 34/34, MC/DC 18/18을 얻었다. GCC 원시 condition outcomes는 34/34이며 별도 비교 초기화를 포함한 18 조건 의무와 분모를 혼동하지 않는다. 소스 SHA-256 및 실행 원본은 coverage/에 보존한다. 도구 리팩터 후 전체 측정을 재실행한다.
+- 추가 검토: 초기 상태가 Boost로 잘못 설정되어도 기존 초기 장애물/먼지 테스트가 통과할 수 있어, 전방·먼지가 없는 첫 주기의 Normal 출력 검증을 추가했다. 이는 기존 Q7 동작의 회귀 증거 보강이며 생산 기능 변경은 없다. 최종 36개 테스트를 원본과 추적 빌드에서 실행한다.
+- 범위/한계: 생산 파일 6개 모두 포함. 테스트/검증 도구/GoogleTest는 제외하며 미구현 HW backend와 웹 시스템 테스트에 대한 수치를 주장하지 않는다. 인증된 측정 도구라는 주장도 하지 않는다. 단위 구현 검증 이후의 시스템 테스트 단계는 별도 승인 대상이다.
+
+
+최종 검증(2026-12-07): `python3 tools/coverage.py`에서 원본 CTest **36/36**, 추적 빌드의 동일 테스트 **36/36**, Statement **61/61**, Branch **34/34**, MC/DC **18/18**을 재확인했다. `python3 tools/test_coverage.py`의 검증 도구 테스트 **8/8**, `python3 tools/validate_implementation.py`의 **14개 모듈 호출 관계 일치**, SA 정적 검사 **137/137**, SD 정적 검사 **102/102**(보고서 링크 2개 추가)가 통과했다. 보고서/README의 상대 파일 링크와 `git -c core.whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol diff --check`도 확인했다. 시스템 테스트·물리 HW 검증·Mermaid 렌더링은 미실행이다.

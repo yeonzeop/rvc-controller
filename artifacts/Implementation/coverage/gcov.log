@@ -1,0 +1,58 @@
+File '/Users/yeonzeop/Desktop/rvc-controller/src/controller.c'
+Lines executed:100.00% of 13
+Branches executed:100.00% of 4
+Taken at least once:100.00% of 4
+Calls executed:100.00% of 6
+Condition outcomes covered:100.00% of 4
+
+Creating 'controller.c.gcov.json.gz'
+Lines executed:100.00% of 13
+
+File '/Users/yeonzeop/Desktop/rvc-controller/src/fsm.c'
+Lines executed:100.00% of 27
+Branches executed:100.00% of 16
+Taken at least once:100.00% of 16
+Calls executed:100.00% of 1
+Condition outcomes covered:100.00% of 16
+
+Creating 'fsm.c.gcov.json.gz'
+Lines executed:100.00% of 27
+
+File '/Users/yeonzeop/Desktop/rvc-controller/src/main.c'
+Lines executed:100.00% of 2
+No branches
+Calls executed:100.00% of 1
+No conditions
+
+Creating 'main.c.gcov.json.gz'
+Lines executed:100.00% of 2
+
+File '/Users/yeonzeop/Desktop/rvc-controller/src/outputs.c'
+Lines executed:100.00% of 7
+Branches executed:100.00% of 2
+Taken at least once:100.00% of 2
+Calls executed:100.00% of 4
+Condition outcomes covered:100.00% of 2
+
+Creating 'outputs.c.gcov.json.gz'
+Lines executed:100.00% of 7
+
+File '/Users/yeonzeop/Desktop/rvc-controller/src/ports.c'
+Lines executed:100.00% of 18
+Branches executed:100.00% of 6
+Taken at least once:100.00% of 6
+Calls executed:100.00% of 6
+Condition outcomes covered:100.00% of 6
+
+Creating 'ports.c.gcov.json.gz'
+Lines executed:100.00% of 18
+
+File '/Users/yeonzeop/Desktop/rvc-controller/src/sensors.c'
+Lines executed:100.00% of 12
+Branches executed:100.00% of 6
+Taken at least once:100.00% of 6
+Calls executed:100.00% of 3
+Condition outcomes covered:100.00% of 6
+
+Creating 'sensors.c.gcov.json.gz'
+Lines executed:100.00% of 12

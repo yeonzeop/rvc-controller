@@ -1,0 +1,342 @@
+[
+  {
+    "file": "src/controller.c",
+    "line": 13,
+    "index": 0,
+    "count": 5,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 3,
+    "destination_block_id": 4
+  },
+  {
+    "file": "src/controller.c",
+    "line": 13,
+    "index": 1,
+    "count": 10,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 3,
+    "destination_block_id": 5
+  },
+  {
+    "file": "src/controller.c",
+    "line": 13,
+    "index": 2,
+    "count": 3,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 4,
+    "destination_block_id": 5
+  },
+  {
+    "file": "src/controller.c",
+    "line": 13,
+    "index": 3,
+    "count": 2,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 4,
+    "destination_block_id": 8
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 5,
+    "index": 0,
+    "count": 16,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 2,
+    "destination_block_id": 3
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 5,
+    "index": 1,
+    "count": 15,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 2,
+    "destination_block_id": 6
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 6,
+    "index": 0,
+    "count": 8,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 3,
+    "destination_block_id": 4
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 6,
+    "index": 1,
+    "count": 8,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 3,
+    "destination_block_id": 5
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 17,
+    "index": 0,
+    "count": 18,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 2,
+    "destination_block_id": 3
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 17,
+    "index": 1,
+    "count": 44,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 2,
+    "destination_block_id": 6
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 18,
+    "index": 0,
+    "count": 5,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 3,
+    "destination_block_id": 4
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 18,
+    "index": 1,
+    "count": 13,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 3,
+    "destination_block_id": 5
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 24,
+    "index": 0,
+    "count": 27,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 6,
+    "destination_block_id": 7
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 24,
+    "index": 1,
+    "count": 30,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 6,
+    "destination_block_id": 9
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 30,
+    "index": 0,
+    "count": 17,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 9,
+    "destination_block_id": 10
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 30,
+    "index": 1,
+    "count": 13,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 9,
+    "destination_block_id": 13
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 31,
+    "index": 0,
+    "count": 12,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 10,
+    "destination_block_id": 11
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 31,
+    "index": 1,
+    "count": 5,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 10,
+    "destination_block_id": 12
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 36,
+    "index": 0,
+    "count": 7,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 13,
+    "destination_block_id": 14
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 36,
+    "index": 1,
+    "count": 11,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 13,
+    "destination_block_id": 15
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 5,
+    "index": 0,
+    "count": 6,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 2,
+    "destination_block_id": 3
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 5,
+    "index": 1,
+    "count": 12,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 2,
+    "destination_block_id": 5
+  },
+  {
+    "file": "src/ports.c",
+    "line": 15,
+    "index": 0,
+    "count": 20,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 3,
+    "destination_block_id": 4
+  },
+  {
+    "file": "src/ports.c",
+    "line": 15,
+    "index": 1,
+    "count": 11,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 3,
+    "destination_block_id": 7
+  },
+  {
+    "file": "src/ports.c",
+    "line": 17,
+    "index": 0,
+    "count": 12,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 5,
+    "destination_block_id": 6
+  },
+  {
+    "file": "src/ports.c",
+    "line": 17,
+    "index": 1,
+    "count": 8,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 5,
+    "destination_block_id": 7
+  },
+  {
+    "file": "src/ports.c",
+    "line": 26,
+    "index": 0,
+    "count": 10,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 2,
+    "destination_block_id": 3
+  },
+  {
+    "file": "src/ports.c",
+    "line": 26,
+    "index": 1,
+    "count": 17,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 2,
+    "destination_block_id": 4
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "index": 0,
+    "count": 7,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 2,
+    "destination_block_id": 3
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "index": 1,
+    "count": 14,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 2,
+    "destination_block_id": 6
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "index": 2,
+    "count": 3,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 3,
+    "destination_block_id": 4
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "index": 3,
+    "count": 4,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 3,
+    "destination_block_id": 6
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "index": 4,
+    "count": 2,
+    "throw": false,
+    "fallthrough": true,
+    "source_block_id": 4,
+    "destination_block_id": 5
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "index": 5,
+    "count": 1,
+    "throw": false,
+    "fallthrough": false,
+    "source_block_id": 4,
+    "destination_block_id": 6
+  }
+]

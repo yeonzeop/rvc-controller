@@ -1,0 +1,11 @@
+[ 13%] Built target rvc_entry
+[ 18%] Built target rvc_entry_test
+[ 36%] Built target rvc
+[ 45%] Built target gtest
+[ 54%] Built target gtest_main
+[ 77%] Building CXX object CMakeFiles/integration_test.dir/tests/integration_test.cpp.o
+[ 86%] Built target sensors_test
+[ 86%] Built target fsm_test
+[ 90%] Built target main_test
+[ 95%] Linking CXX executable integration_test
+[100%] Built target integration_test

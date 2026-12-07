@@ -1,0 +1,549 @@
+{
+  "format_version": "2",
+  "gcc_version": "16.2.0",
+  "current_working_directory": "/Users/yeonzeop/Desktop/rvc-controller/build",
+  "data_file": "/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/fsm.c.gcno",
+  "files": [
+    {
+      "file": "/Users/yeonzeop/Desktop/rvc-controller/src/fsm.c",
+      "functions": [
+        {
+          "name": "rvc_select_turn",
+          "demangled_name": "rvc_select_turn",
+          "start_line": 3,
+          "start_column": 11,
+          "end_line": 12,
+          "end_column": 1,
+          "blocks": 6,
+          "blocks_executed": 6,
+          "execution_count": 31,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        },
+        {
+          "name": "rvc_advance_fsm",
+          "demangled_name": "rvc_advance_fsm",
+          "start_line": 14,
+          "start_column": 10,
+          "end_line": 42,
+          "end_column": 1,
+          "blocks": 16,
+          "blocks_executed": 16,
+          "execution_count": 62,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        },
+        {
+          "name": "rvc_split_plan",
+          "demangled_name": "rvc_split_plan",
+          "start_line": 44,
+          "start_column": 9,
+          "end_line": 47,
+          "end_column": 1,
+          "blocks": 2,
+          "blocks_executed": 2,
+          "execution_count": 20,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        }
+      ],
+      "lines": [
+        {
+          "line_number": 3,
+          "function_name": "rvc_select_turn",
+          "count": 31,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 5,
+          "function_name": "rvc_select_turn",
+          "count": 31,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [
+            {
+              "count": 16,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 2,
+              "destination_block_id": 3
+            },
+            {
+              "count": 15,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 2,
+              "destination_block_id": 6
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 6,
+          "function_name": "rvc_select_turn",
+          "count": 16,
+          "unexecuted_block": false,
+          "block_ids": [
+            3
+          ],
+          "branches": [
+            {
+              "count": 8,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 3,
+              "destination_block_id": 4
+            },
+            {
+              "count": 8,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 3,
+              "destination_block_id": 5
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 7,
+          "function_name": "rvc_select_turn",
+          "count": 8,
+          "unexecuted_block": false,
+          "block_ids": [
+            4
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 9,
+          "function_name": "rvc_select_turn",
+          "count": 8,
+          "unexecuted_block": false,
+          "block_ids": [
+            5
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 11,
+          "function_name": "rvc_select_turn",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [
+            6
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 14,
+          "function_name": "rvc_advance_fsm",
+          "count": 62,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 17,
+          "function_name": "rvc_advance_fsm",
+          "count": 62,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [
+            {
+              "count": 18,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 2,
+              "destination_block_id": 3
+            },
+            {
+              "count": 44,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 2,
+              "destination_block_id": 6
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 18,
+          "function_name": "rvc_advance_fsm",
+          "count": 18,
+          "unexecuted_block": false,
+          "block_ids": [
+            3
+          ],
+          "branches": [
+            {
+              "count": 5,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 3,
+              "destination_block_id": 4
+            },
+            {
+              "count": 13,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 3,
+              "destination_block_id": 5
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 19,
+          "function_name": "rvc_advance_fsm",
+          "count": 5,
+          "unexecuted_block": false,
+          "block_ids": [
+            4
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 21,
+          "function_name": "rvc_advance_fsm",
+          "count": 13,
+          "unexecuted_block": false,
+          "block_ids": [
+            5
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 24,
+          "function_name": "rvc_advance_fsm",
+          "count": 57,
+          "unexecuted_block": false,
+          "block_ids": [
+            6
+          ],
+          "branches": [
+            {
+              "count": 27,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 6,
+              "destination_block_id": 7
+            },
+            {
+              "count": 30,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 6,
+              "destination_block_id": 9
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 25,
+          "function_name": "rvc_advance_fsm",
+          "count": 27,
+          "unexecuted_block": false,
+          "block_ids": [
+            7
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 7,
+              "destination_block_id": 1,
+              "returned": 27
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 26,
+          "function_name": "rvc_advance_fsm",
+          "count": 27,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 27,
+          "function_name": "rvc_advance_fsm",
+          "count": 27,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 28,
+          "function_name": "rvc_advance_fsm",
+          "count": 27,
+          "unexecuted_block": false,
+          "block_ids": [
+            8
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 30,
+          "function_name": "rvc_advance_fsm",
+          "count": 30,
+          "unexecuted_block": false,
+          "block_ids": [
+            9
+          ],
+          "branches": [
+            {
+              "count": 17,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 9,
+              "destination_block_id": 10
+            },
+            {
+              "count": 13,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 9,
+              "destination_block_id": 13
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 31,
+          "function_name": "rvc_advance_fsm",
+          "count": 17,
+          "unexecuted_block": false,
+          "block_ids": [
+            10
+          ],
+          "branches": [
+            {
+              "count": 12,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 10,
+              "destination_block_id": 11
+            },
+            {
+              "count": 5,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 10,
+              "destination_block_id": 12
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 32,
+          "function_name": "rvc_advance_fsm",
+          "count": 12,
+          "unexecuted_block": false,
+          "block_ids": [
+            11
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 34,
+          "function_name": "rvc_advance_fsm",
+          "count": 5,
+          "unexecuted_block": false,
+          "block_ids": [
+            12
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 36,
+          "function_name": "rvc_advance_fsm",
+          "count": 18,
+          "unexecuted_block": false,
+          "block_ids": [
+            13
+          ],
+          "branches": [
+            {
+              "count": 7,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 13,
+              "destination_block_id": 14
+            },
+            {
+              "count": 11,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 13,
+              "destination_block_id": 15
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 37,
+          "function_name": "rvc_advance_fsm",
+          "count": 7,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 38,
+          "function_name": "rvc_advance_fsm",
+          "count": 7,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 39,
+          "function_name": "rvc_advance_fsm",
+          "count": 7,
+          "unexecuted_block": false,
+          "block_ids": [
+            14
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 41,
+          "function_name": "rvc_advance_fsm",
+          "count": 11,
+          "unexecuted_block": false,
+          "block_ids": [
+            15
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 44,
+          "function_name": "rvc_split_plan",
+          "count": 20,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 46,
+          "function_name": "rvc_split_plan",
+          "count": 20,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}

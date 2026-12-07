@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/yeonzeop/Desktop/rvc-controller/tools/coverage.py", line 282, in <module>
+    main()
+    ~~~~^^
+  File "/Users/yeonzeop/Desktop/rvc-controller/tools/coverage.py", line 230, in main
+    s, d = inventory(file, args.clang)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/Users/yeonzeop/Desktop/rvc-controller/tools/coverage.py", line 93, in inventory
+    walk(body)
+    ~~~~^^^^^^
+  File "/Users/yeonzeop/Desktop/rvc-controller/tools/coverage.py", line 61, in walk
+    walk(child)
+    ~~~~^^^^^^^
+  File "/Users/yeonzeop/Desktop/rvc-controller/tools/coverage.py", line 68, in walk
+    line = location(node, source)
+  File "/Users/yeonzeop/Desktop/rvc-controller/tools/coverage.py", line 35, in location
+    assert 'offset' in pos, pos
+           ^^^^^^^^^^^^^^^
+AssertionError: {'spellingLoc': {'offset': 795, 'file': '/Library/Developer/CommandLineTools/usr/lib/clang/21/include/stdbool.h', 'line': 24, 'col': 14, 'tokLen': 5, 'includedFrom': {'file': '/Users/yeonzeop/Desktop/rvc-controller/src/rvc_internal.h'}}, 'expansionLoc': {'offset': 365, 'file': '/Users/yeonzeop/Desktop/rvc-controller/src/ports.c', 'line': 14, 'col': 5, 'tokLen': 4}}

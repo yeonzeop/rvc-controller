@@ -1,0 +1,638 @@
+[
+  {
+    "decision": {
+      "file": "src/controller.c",
+      "line": 9,
+      "expression": "context.state == STATE_TURNING",
+      "terms": [
+        "context.state == STATE_TURNING"
+      ],
+      "operator": "single",
+      "id": 0
+    },
+    "condition_index": 0,
+    "condition": "context.state == STATE_TURNING",
+    "pair": [
+      {
+        "test": "ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust",
+        "sequence": 0,
+        "decision": 0,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn",
+        "sequence": 10,
+        "decision": 0,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/controller.c",
+      "line": 13,
+      "expression": "!turning || progress.turn_complete",
+      "terms": [
+        "!turning",
+        "progress.turn_complete"
+      ],
+      "operator": "or",
+      "id": 1
+    },
+    "condition_index": 0,
+    "condition": "!turning",
+    "pair": [
+      {
+        "test": "ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust",
+        "sequence": 2,
+        "decision": 1,
+        "result": 1,
+        "terms": [
+          1,
+          -1
+        ]
+      },
+      {
+        "test": "Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn",
+        "sequence": 13,
+        "decision": 1,
+        "result": 0,
+        "terms": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/controller.c",
+      "line": 13,
+      "expression": "!turning || progress.turn_complete",
+      "terms": [
+        "!turning",
+        "progress.turn_complete"
+      ],
+      "operator": "or",
+      "id": 1
+    },
+    "condition_index": 1,
+    "condition": "progress.turn_complete",
+    "pair": [
+      {
+        "test": "Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn",
+        "sequence": 13,
+        "decision": 1,
+        "result": 0,
+        "terms": [
+          0,
+          0
+        ]
+      },
+      {
+        "test": "Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn",
+        "sequence": 21,
+        "decision": 1,
+        "result": 1,
+        "terms": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 5,
+      "expression": "right",
+      "terms": [
+        "right"
+      ],
+      "operator": "single",
+      "id": 2
+    },
+    "condition_index": 0,
+    "condition": "right",
+    "pair": [
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 2,
+        "decision": 2,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 8,
+        "decision": 2,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 6,
+      "expression": "left",
+      "terms": [
+        "left"
+      ],
+      "operator": "single",
+      "id": 3
+    },
+    "condition_index": 0,
+    "condition": "left",
+    "pair": [
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 9,
+        "decision": 3,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 13,
+        "decision": 3,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 17,
+      "expression": "context->state == STATE_TURNING",
+      "terms": [
+        "context->state == STATE_TURNING"
+      ],
+      "operator": "single",
+      "id": 4
+    },
+    "condition_index": 0,
+    "condition": "context->state == STATE_TURNING",
+    "pair": [
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 0,
+        "decision": 4,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 56,
+        "decision": 4,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 18,
+      "expression": "!progress->turn_complete",
+      "terms": [
+        "!progress->turn_complete"
+      ],
+      "operator": "single",
+      "id": 5
+    },
+    "condition_index": 0,
+    "condition": "!progress->turn_complete",
+    "pair": [
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 57,
+        "decision": 5,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick",
+        "sequence": 1,
+        "decision": 5,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 24,
+      "expression": "evaluation->situation.general_obstacle",
+      "terms": [
+        "evaluation->situation.general_obstacle"
+      ],
+      "operator": "single",
+      "id": 6
+    },
+    "condition_index": 0,
+    "condition": "evaluation->situation.general_obstacle",
+    "pair": [
+      {
+        "test": "Fsm.Q1Q5ObstacleOverridesEveryStateAndDust",
+        "sequence": 1,
+        "decision": 6,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      },
+      {
+        "test": "Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost",
+        "sequence": 2,
+        "decision": 6,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 30,
+      "expression": "context->state == STATE_BOOST",
+      "terms": [
+        "context->state == STATE_BOOST"
+      ],
+      "operator": "single",
+      "id": 7
+    },
+    "condition_index": 0,
+    "condition": "context->state == STATE_BOOST",
+    "pair": [
+      {
+        "test": "Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost",
+        "sequence": 3,
+        "decision": 7,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks",
+        "sequence": 6,
+        "decision": 7,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 31,
+      "expression": "progress->now_tick - context->boost_started_tick < UINT64_C(3)",
+      "terms": [
+        "progress->now_tick - context->boost_started_tick < UINT64_C(3)"
+      ],
+      "operator": "single",
+      "id": 8
+    },
+    "condition_index": 0,
+    "condition": "progress->now_tick - context->boost_started_tick < UINT64_C(3)",
+    "pair": [
+      {
+        "test": "Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks",
+        "sequence": 7,
+        "decision": 8,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      },
+      {
+        "test": "Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks",
+        "sequence": 31,
+        "decision": 8,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/fsm.c",
+      "line": 36,
+      "expression": "evaluation->dust",
+      "terms": [
+        "evaluation->dust"
+      ],
+      "operator": "single",
+      "id": 9
+    },
+    "condition_index": 0,
+    "condition": "evaluation->dust",
+    "pair": [
+      {
+        "test": "Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost",
+        "sequence": 4,
+        "decision": 9,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost",
+        "sequence": 9,
+        "decision": 9,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/outputs.c",
+      "line": 5,
+      "expression": "intents->cleaning == RVC_OFF",
+      "terms": [
+        "intents->cleaning == RVC_OFF"
+      ],
+      "operator": "single",
+      "id": 10
+    },
+    "condition_index": 0,
+    "condition": "intents->cleaning == RVC_OFF",
+    "pair": [
+      {
+        "test": "ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust",
+        "sequence": 8,
+        "decision": 10,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder",
+        "sequence": 0,
+        "decision": 10,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/ports.c",
+      "line": 15,
+      "expression": "turning",
+      "terms": [
+        "turning"
+      ],
+      "operator": "single",
+      "id": 11
+    },
+    "condition_index": 0,
+    "condition": "turning",
+    "pair": [
+      {
+        "test": "ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust",
+        "sequence": 1,
+        "decision": 11,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt",
+        "sequence": 2,
+        "decision": 11,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/ports.c",
+      "line": 17,
+      "expression": "executed >= target_degrees[active_direction]",
+      "terms": [
+        "executed >= target_degrees[active_direction]"
+      ],
+      "operator": "single",
+      "id": 12
+    },
+    "condition_index": 0,
+    "condition": "executed >= target_degrees[active_direction]",
+    "pair": [
+      {
+        "test": "Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt",
+        "sequence": 3,
+        "decision": 12,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      },
+      {
+        "test": "Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt",
+        "sequence": 6,
+        "decision": 12,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/ports.c",
+      "line": 26,
+      "expression": "begin_turn",
+      "terms": [
+        "begin_turn"
+      ],
+      "operator": "single",
+      "id": 13
+    },
+    "condition_index": 0,
+    "condition": "begin_turn",
+    "pair": [
+      {
+        "test": "ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust",
+        "sequence": 9,
+        "decision": 13,
+        "result": 0,
+        "terms": [
+          0
+        ]
+      },
+      {
+        "test": "Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt",
+        "sequence": 0,
+        "decision": 13,
+        "result": 1,
+        "terms": [
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/sensors.c",
+      "line": 23,
+      "expression": "obstacles->front && obstacles->left && obstacles->right",
+      "terms": [
+        "obstacles->front",
+        "obstacles->left",
+        "obstacles->right"
+      ],
+      "operator": "and",
+      "id": 14
+    },
+    "condition_index": 0,
+    "condition": "obstacles->front",
+    "pair": [
+      {
+        "test": "AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0",
+        "sequence": 0,
+        "decision": 14,
+        "result": 0,
+        "terms": [
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "test": "AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7",
+        "sequence": 0,
+        "decision": 14,
+        "result": 1,
+        "terms": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/sensors.c",
+      "line": 23,
+      "expression": "obstacles->front && obstacles->left && obstacles->right",
+      "terms": [
+        "obstacles->front",
+        "obstacles->left",
+        "obstacles->right"
+      ],
+      "operator": "and",
+      "id": 14
+    },
+    "condition_index": 1,
+    "condition": "obstacles->left",
+    "pair": [
+      {
+        "test": "AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1",
+        "sequence": 0,
+        "decision": 14,
+        "result": 0,
+        "terms": [
+          1,
+          0,
+          -1
+        ]
+      },
+      {
+        "test": "AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7",
+        "sequence": 0,
+        "decision": 14,
+        "result": 1,
+        "terms": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "decision": {
+      "file": "src/sensors.c",
+      "line": 23,
+      "expression": "obstacles->front && obstacles->left && obstacles->right",
+      "terms": [
+        "obstacles->front",
+        "obstacles->left",
+        "obstacles->right"
+      ],
+      "operator": "and",
+      "id": 14
+    },
+    "condition_index": 2,
+    "condition": "obstacles->right",
+    "pair": [
+      {
+        "test": "AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3",
+        "sequence": 0,
+        "decision": 14,
+        "result": 0,
+        "terms": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "test": "AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7",
+        "sequence": 0,
+        "decision": 14,
+        "result": 1,
+        "terms": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+]

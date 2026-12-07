@@ -5,6 +5,18 @@ class Ports : public testing::Test {
     void SetUp() override { fake = FakePlatform{}; }
 };
 
+TEST(ControllerInitial, Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust)
+{
+    fake = FakePlatform{};
+    fake.snapshot = {false, true, true, false};
+    rvc_controller_cycle();
+    EXPECT_EQ(fake.events, (std::vector<char>{'T', 'S', 'D', 'C'}));
+    EXPECT_EQ(fake.direction, RVC_FORWARD);
+    EXPECT_EQ(fake.cleaning, RVC_NORMAL);
+    EXPECT_EQ(fake.snapshots, 1u);
+    EXPECT_EQ(fake.starts, 0u);
+}
+
 TEST_F(Ports, SnapshotAndExternalTickAreReadOnce)
 {
     fake.snapshot = {true, false, true, true};

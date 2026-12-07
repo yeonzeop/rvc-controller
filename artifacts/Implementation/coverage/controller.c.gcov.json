@@ -1,0 +1,248 @@
+{
+  "format_version": "2",
+  "gcc_version": "16.2.0",
+  "current_working_directory": "/Users/yeonzeop/Desktop/rvc-controller/build",
+  "data_file": "/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/controller.c.gcno",
+  "files": [
+    {
+      "file": "/Users/yeonzeop/Desktop/rvc-controller/src/controller.c",
+      "functions": [
+        {
+          "name": "rvc_controller_cycle",
+          "demangled_name": "rvc_controller_cycle",
+          "start_line": 7,
+          "start_column": 6,
+          "end_line": 22,
+          "end_column": 1,
+          "blocks": 10,
+          "blocks_executed": 10,
+          "execution_count": 15,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        }
+      ],
+      "lines": [
+        {
+          "line_number": 7,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 9,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 10,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 2,
+              "destination_block_id": 1,
+              "returned": 15
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 12,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 13,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [
+            3,
+            4
+          ],
+          "branches": [
+            {
+              "count": 5,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 3,
+              "destination_block_id": 4
+            },
+            {
+              "count": 10,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 3,
+              "destination_block_id": 5
+            },
+            {
+              "count": 3,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 4,
+              "destination_block_id": 5
+            },
+            {
+              "count": 2,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 4,
+              "destination_block_id": 8
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 4,
+              "covered": 4,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 14,
+          "function_name": "rvc_controller_cycle",
+          "count": 13,
+          "unexecuted_block": false,
+          "block_ids": [
+            5
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 5,
+              "destination_block_id": 1,
+              "returned": 13
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 15,
+          "function_name": "rvc_controller_cycle",
+          "count": 13,
+          "unexecuted_block": false,
+          "block_ids": [
+            6
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 6,
+              "destination_block_id": 1,
+              "returned": 13
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 16,
+          "function_name": "rvc_controller_cycle",
+          "count": 13,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 17,
+          "function_name": "rvc_controller_cycle",
+          "count": 13,
+          "unexecuted_block": false,
+          "block_ids": [
+            7
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 19,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [
+            8
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 8,
+              "destination_block_id": 1,
+              "returned": 15
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 20,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [
+            9
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 9,
+              "destination_block_id": 1,
+              "returned": 15
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 21,
+          "function_name": "rvc_controller_cycle",
+          "count": 15,
+          "unexecuted_block": false,
+          "block_ids": [
+            10
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 10,
+              "destination_block_id": 1,
+              "returned": 14
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 22,
+          "function_name": "rvc_controller_cycle",
+          "count": 14,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "modules": 14,
+  "passed": true,
+  "calls": {
+    "rvc_controller_cycle": [
+      "rvc_advance_fsm",
+      "rvc_evaluate_situation",
+      "rvc_read_progress",
+      "rvc_read_sensors",
+      "rvc_split_plan",
+      "rvc_write_outputs"
+    ],
+    "rvc_select_turn": [],
+    "rvc_advance_fsm": [
+      "rvc_select_turn"
+    ],
+    "rvc_split_plan": [],
+    "main": [
+      "rvc_controller_cycle"
+    ],
+    "rvc_write_outputs": [
+      "rvc_send_clean",
+      "rvc_send_direction"
+    ],
+    "rvc_acquire_snapshot": [
+      "rvc_platform_snapshot"
+    ],
+    "rvc_read_progress": [
+      "rvc_motion_executed_degrees",
+      "rvc_platform_tick"
+    ],
+    "rvc_send_direction": [
+      "rvc_motion_maintain",
+      "rvc_motion_start_turn"
+    ],
+    "rvc_send_clean": [
+      "rvc_platform_clean"
+    ],
+    "rvc_interpret_obstacle": [],
+    "rvc_interpret_dust": [],
+    "rvc_read_sensors": [
+      "rvc_acquire_snapshot",
+      "rvc_interpret_dust",
+      "rvc_interpret_obstacle"
+    ],
+    "rvc_evaluate_situation": []
+  },
+  "scope": "Exact direct-call sets; dynamic ordering is tested separately."
+}

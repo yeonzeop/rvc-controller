@@ -1,0 +1,114 @@
+[
+  {
+    "file": "src/controller.c",
+    "line": 13,
+    "count": 4,
+    "covered": 4,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 5,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 6,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 17,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 18,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 24,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 30,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 31,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 36,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 5,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/ports.c",
+    "line": 15,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/ports.c",
+    "line": 17,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/ports.c",
+    "line": 26,
+    "count": 2,
+    "covered": 2,
+    "not_covered_true": [],
+    "not_covered_false": []
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "count": 6,
+    "covered": 6,
+    "not_covered_true": [],
+    "not_covered_false": []
+  }
+]

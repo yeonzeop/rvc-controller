@@ -1,0 +1,23 @@
+[  8%] Building C object CMakeFiles/rvc_entry.dir/build/trace-source/main.c.o
+[  8%] Building C object CMakeFiles/rvc_entry_test.dir/build/trace-source/main.c.o
+[ 13%] Building C object CMakeFiles/rvc.dir/build/trace-source/sensors.c.o
+[ 21%] Built target gtest
+[ 26%] Building C object CMakeFiles/rvc.dir/build/trace-source/fsm.c.o
+[ 26%] Built target rvc_entry_test
+[ 26%] Built target rvc_entry
+[ 30%] Building C object CMakeFiles/rvc.dir/build/trace-source/ports.c.o
+[ 34%] Building C object CMakeFiles/rvc.dir/build/trace-source/outputs.c.o
+[ 39%] Building C object CMakeFiles/rvc.dir/build/trace-source/controller.c.o
+[ 47%] Built target gtest_main
+[ 52%] Building C object CMakeFiles/rvc.dir/build/trace-source/decision_trace.c.o
+[ 56%] Linking C static library librvc.a
+[ 56%] Built target rvc
+[ 65%] Linking CXX executable main_test
+[ 73%] Linking CXX executable sensors_test
+[ 73%] Linking CXX executable fsm_test
+[ 73%] Building CXX object CMakeFiles/integration_test.dir/tests/integration_test.cpp.o
+[ 78%] Built target fsm_test
+[ 82%] Built target sensors_test
+[ 86%] Linking CXX executable integration_test
+[ 95%] Built target main_test
+[100%] Built target integration_test

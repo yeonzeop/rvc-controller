@@ -1,0 +1,279 @@
+{
+  "format_version": "2",
+  "gcc_version": "16.2.0",
+  "current_working_directory": "/Users/yeonzeop/Desktop/rvc-controller/build",
+  "data_file": "/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/sensors.c.gcno",
+  "files": [
+    {
+      "file": "/Users/yeonzeop/Desktop/rvc-controller/src/sensors.c",
+      "functions": [
+        {
+          "name": "rvc_interpret_obstacle",
+          "demangled_name": "rvc_interpret_obstacle",
+          "start_line": 3,
+          "start_column": 16,
+          "end_line": 6,
+          "end_column": 1,
+          "blocks": 2,
+          "blocks_executed": 2,
+          "execution_count": 29,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        },
+        {
+          "name": "rvc_interpret_dust",
+          "demangled_name": "rvc_interpret_dust",
+          "start_line": 8,
+          "start_column": 6,
+          "end_line": 11,
+          "end_column": 1,
+          "blocks": 2,
+          "blocks_executed": 2,
+          "execution_count": 29,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        },
+        {
+          "name": "rvc_read_sensors",
+          "demangled_name": "rvc_read_sensors",
+          "start_line": 13,
+          "start_column": 12,
+          "end_line": 19,
+          "end_column": 1,
+          "blocks": 5,
+          "blocks_executed": 5,
+          "execution_count": 29,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        },
+        {
+          "name": "rvc_evaluate_situation",
+          "demangled_name": "rvc_evaluate_situation",
+          "start_line": 21,
+          "start_column": 19,
+          "end_line": 25,
+          "end_column": 1,
+          "blocks": 7,
+          "blocks_executed": 7,
+          "execution_count": 21,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        }
+      ],
+      "lines": [
+        {
+          "line_number": 3,
+          "function_name": "rvc_interpret_obstacle",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 5,
+          "function_name": "rvc_interpret_obstacle",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 8,
+          "function_name": "rvc_interpret_dust",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 10,
+          "function_name": "rvc_interpret_dust",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 13,
+          "function_name": "rvc_read_sensors",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 15,
+          "function_name": "rvc_read_sensors",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 2,
+              "destination_block_id": 1,
+              "returned": 29
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 16,
+          "function_name": "rvc_read_sensors",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [
+            3
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 3,
+              "destination_block_id": 1,
+              "returned": 29
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 17,
+          "function_name": "rvc_read_sensors",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [
+            4
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 4,
+              "destination_block_id": 1,
+              "returned": 29
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 18,
+          "function_name": "rvc_read_sensors",
+          "count": 29,
+          "unexecuted_block": false,
+          "block_ids": [
+            5
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 21,
+          "function_name": "rvc_evaluate_situation",
+          "count": 21,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 23,
+          "function_name": "rvc_evaluate_situation",
+          "count": 21,
+          "unexecuted_block": false,
+          "block_ids": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "branches": [
+            {
+              "count": 7,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 2,
+              "destination_block_id": 3
+            },
+            {
+              "count": 14,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 2,
+              "destination_block_id": 6
+            },
+            {
+              "count": 3,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 3,
+              "destination_block_id": 4
+            },
+            {
+              "count": 4,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 3,
+              "destination_block_id": 6
+            },
+            {
+              "count": 2,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 4,
+              "destination_block_id": 5
+            },
+            {
+              "count": 1,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 4,
+              "destination_block_id": 6
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 6,
+              "covered": 6,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 24,
+          "function_name": "rvc_evaluate_situation",
+          "count": 21,
+          "unexecuted_block": false,
+          "block_ids": [
+            7
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}

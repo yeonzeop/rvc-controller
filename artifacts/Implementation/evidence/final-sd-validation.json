@@ -1,0 +1,6 @@
+{
+  "scope": "Static document structure and traceability only; no execution, formal FSM proof or Mermaid rendering.",
+  "checks": 102,
+  "passed": 102,
+  "failed": []
+}

@@ -1,0 +1,429 @@
+[
+  {
+    "file": "src/controller.c",
+    "line": 9,
+    "kind": "DeclStmt",
+    "source": "const bool turning = context.state == STATE_TURNING;",
+    "execution_count": 15
+  },
+  {
+    "file": "src/controller.c",
+    "line": 10,
+    "kind": "DeclStmt",
+    "source": "const Progress progress = rvc_read_progress(turning, context.active_direction);",
+    "execution_count": 15
+  },
+  {
+    "file": "src/controller.c",
+    "line": 12,
+    "kind": "DeclStmt",
+    "source": "const Evaluation *current = NULL;",
+    "execution_count": 15
+  },
+  {
+    "file": "src/controller.c",
+    "line": 13,
+    "kind": "IfStmt",
+    "source": "if (!turning || progress.turn_complete) {",
+    "execution_count": 15
+  },
+  {
+    "file": "src/controller.c",
+    "line": 14,
+    "kind": "DeclStmt",
+    "source": "const SensorData sensors = rvc_read_sensors();",
+    "execution_count": 13
+  },
+  {
+    "file": "src/controller.c",
+    "line": 15,
+    "kind": "BinaryOperator",
+    "source": "evaluation.situation = rvc_evaluate_situation(&sensors.obstacles);",
+    "execution_count": 13
+  },
+  {
+    "file": "src/controller.c",
+    "line": 16,
+    "kind": "BinaryOperator",
+    "source": "evaluation.dust = sensors.dust;",
+    "execution_count": 13
+  },
+  {
+    "file": "src/controller.c",
+    "line": 17,
+    "kind": "BinaryOperator",
+    "source": "current = &evaluation;",
+    "execution_count": 13
+  },
+  {
+    "file": "src/controller.c",
+    "line": 19,
+    "kind": "DeclStmt",
+    "source": "const Decision decision = rvc_advance_fsm(&context, current, &progress);",
+    "execution_count": 15
+  },
+  {
+    "file": "src/controller.c",
+    "line": 20,
+    "kind": "DeclStmt",
+    "source": "const Intents intents = rvc_split_plan(&decision.plan);",
+    "execution_count": 15
+  },
+  {
+    "file": "src/controller.c",
+    "line": 21,
+    "kind": "CallExpr",
+    "source": "rvc_write_outputs(&intents, decision.begin_turn);",
+    "execution_count": 15
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 5,
+    "kind": "IfStmt",
+    "source": "if (right) {",
+    "execution_count": 31
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 6,
+    "kind": "IfStmt",
+    "source": "if (left) {",
+    "execution_count": 16
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 7,
+    "kind": "ReturnStmt",
+    "source": "return RVC_TURN_AROUND;",
+    "execution_count": 8
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 9,
+    "kind": "ReturnStmt",
+    "source": "return RVC_LEFT;",
+    "execution_count": 8
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 11,
+    "kind": "ReturnStmt",
+    "source": "return RVC_RIGHT;",
+    "execution_count": 15
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 17,
+    "kind": "IfStmt",
+    "source": "if (context->state == STATE_TURNING) {",
+    "execution_count": 62
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 18,
+    "kind": "IfStmt",
+    "source": "if (!progress->turn_complete) {",
+    "execution_count": 18
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 19,
+    "kind": "ReturnStmt",
+    "source": "return (Decision){{context->active_direction, RVC_OFF}, false};",
+    "execution_count": 5
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 21,
+    "kind": "BinaryOperator",
+    "source": "context->state = STATE_NORMAL;",
+    "execution_count": 13
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 24,
+    "kind": "IfStmt",
+    "source": "if (evaluation->situation.general_obstacle) {",
+    "execution_count": 57
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 25,
+    "kind": "DeclStmt",
+    "source": "const Direction direction = rvc_select_turn(evaluation->situation.left, evaluation->situation.right);",
+    "execution_count": 27
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 26,
+    "kind": "BinaryOperator",
+    "source": "context->state = STATE_TURNING;",
+    "execution_count": 27
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 27,
+    "kind": "BinaryOperator",
+    "source": "context->active_direction = direction;",
+    "execution_count": 27
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 28,
+    "kind": "ReturnStmt",
+    "source": "return (Decision){{direction, RVC_OFF}, true};",
+    "execution_count": 27
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 30,
+    "kind": "IfStmt",
+    "source": "if (context->state == STATE_BOOST) {",
+    "execution_count": 30
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 31,
+    "kind": "IfStmt",
+    "source": "if (progress->now_tick - context->boost_started_tick < UINT64_C(3)) {",
+    "execution_count": 17
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 32,
+    "kind": "ReturnStmt",
+    "source": "return (Decision){{RVC_FORWARD, RVC_BOOST}, false};",
+    "execution_count": 12
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 34,
+    "kind": "BinaryOperator",
+    "source": "context->state = STATE_NORMAL;",
+    "execution_count": 5
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 36,
+    "kind": "IfStmt",
+    "source": "if (evaluation->dust) {",
+    "execution_count": 18
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 37,
+    "kind": "BinaryOperator",
+    "source": "context->state = STATE_BOOST;",
+    "execution_count": 7
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 38,
+    "kind": "BinaryOperator",
+    "source": "context->boost_started_tick = progress->now_tick;",
+    "execution_count": 7
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 39,
+    "kind": "ReturnStmt",
+    "source": "return (Decision){{RVC_FORWARD, RVC_BOOST}, false};",
+    "execution_count": 7
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 41,
+    "kind": "ReturnStmt",
+    "source": "return (Decision){{RVC_FORWARD, RVC_NORMAL}, false};",
+    "execution_count": 11
+  },
+  {
+    "file": "src/fsm.c",
+    "line": 46,
+    "kind": "ReturnStmt",
+    "source": "return (Intents){plan->motion, plan->cleaning};",
+    "execution_count": 20
+  },
+  {
+    "file": "src/main.c",
+    "line": 6,
+    "kind": "CallExpr",
+    "source": "rvc_controller_cycle();",
+    "execution_count": 3
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 5,
+    "kind": "IfStmt",
+    "source": "if (intents->cleaning == RVC_OFF) {",
+    "execution_count": 18
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 6,
+    "kind": "CallExpr",
+    "source": "rvc_send_clean(intents->cleaning);",
+    "execution_count": 6
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 7,
+    "kind": "CallExpr",
+    "source": "rvc_send_direction(intents->motion, begin_turn);",
+    "execution_count": 6
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 9,
+    "kind": "CallExpr",
+    "source": "rvc_send_direction(intents->motion, begin_turn);",
+    "execution_count": 12
+  },
+  {
+    "file": "src/outputs.c",
+    "line": 10,
+    "kind": "CallExpr",
+    "source": "rvc_send_clean(intents->cleaning);",
+    "execution_count": 12
+  },
+  {
+    "file": "src/ports.c",
+    "line": 8,
+    "kind": "ReturnStmt",
+    "source": "return rvc_platform_snapshot();",
+    "execution_count": 14
+  },
+  {
+    "file": "src/ports.c",
+    "line": 13,
+    "kind": "DeclStmt",
+    "source": "const uint64_t tick = rvc_platform_tick();",
+    "execution_count": 31
+  },
+  {
+    "file": "src/ports.c",
+    "line": 14,
+    "kind": "DeclStmt",
+    "source": "bool complete = false;",
+    "execution_count": 31
+  },
+  {
+    "file": "src/ports.c",
+    "line": 15,
+    "kind": "IfStmt",
+    "source": "if (turning) {",
+    "execution_count": 31
+  },
+  {
+    "file": "src/ports.c",
+    "line": 16,
+    "kind": "DeclStmt",
+    "source": "const double executed = rvc_motion_executed_degrees();",
+    "execution_count": 20
+  },
+  {
+    "file": "src/ports.c",
+    "line": 17,
+    "kind": "IfStmt",
+    "source": "if (executed >= target_degrees[active_direction]) {",
+    "execution_count": 20
+  },
+  {
+    "file": "src/ports.c",
+    "line": 18,
+    "kind": "BinaryOperator",
+    "source": "complete = true;",
+    "execution_count": 12
+  },
+  {
+    "file": "src/ports.c",
+    "line": 21,
+    "kind": "ReturnStmt",
+    "source": "return (Progress){tick, complete};",
+    "execution_count": 31
+  },
+  {
+    "file": "src/ports.c",
+    "line": 26,
+    "kind": "IfStmt",
+    "source": "if (begin_turn) {",
+    "execution_count": 27
+  },
+  {
+    "file": "src/ports.c",
+    "line": 27,
+    "kind": "CallExpr",
+    "source": "rvc_motion_start_turn(direction, target_degrees[direction]);",
+    "execution_count": 10
+  },
+  {
+    "file": "src/ports.c",
+    "line": 29,
+    "kind": "CallExpr",
+    "source": "rvc_motion_maintain(direction);",
+    "execution_count": 17
+  },
+  {
+    "file": "src/ports.c",
+    "line": 35,
+    "kind": "CallExpr",
+    "source": "rvc_platform_clean(cleaning);",
+    "execution_count": 18
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 5,
+    "kind": "ReturnStmt",
+    "source": "return (ObstacleStatus){snapshot->front, snapshot->left, snapshot->right};",
+    "execution_count": 29
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 10,
+    "kind": "ReturnStmt",
+    "source": "return snapshot->dust;",
+    "execution_count": 29
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 15,
+    "kind": "DeclStmt",
+    "source": "const SensorSnapshot snapshot = rvc_acquire_snapshot();",
+    "execution_count": 29
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 16,
+    "kind": "DeclStmt",
+    "source": "const ObstacleStatus obstacles = rvc_interpret_obstacle(&snapshot);",
+    "execution_count": 29
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 17,
+    "kind": "DeclStmt",
+    "source": "const bool dust = rvc_interpret_dust(&snapshot);",
+    "execution_count": 29
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 18,
+    "kind": "ReturnStmt",
+    "source": "return (SensorData){obstacles, dust};",
+    "execution_count": 29
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 23,
+    "kind": "DeclStmt",
+    "source": "const bool all_blocked = obstacles->front && obstacles->left && obstacles->right;",
+    "execution_count": 21
+  },
+  {
+    "file": "src/sensors.c",
+    "line": 24,
+    "kind": "ReturnStmt",
+    "source": "return (ObstacleSituation){obstacles->front, obstacles->left, obstacles->right, obstacles->front, all_blocked};",
+    "execution_count": 21
+  }
+]

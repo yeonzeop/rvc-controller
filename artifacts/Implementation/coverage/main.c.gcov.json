@@ -1,0 +1,59 @@
+{
+  "format_version": "2",
+  "gcc_version": "16.2.0",
+  "current_working_directory": "/Users/yeonzeop/Desktop/rvc-controller/build",
+  "data_file": "/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc_entry_test.dir/src/main.c.gcno",
+  "files": [
+    {
+      "file": "/Users/yeonzeop/Desktop/rvc-controller/src/main.c",
+      "functions": [
+        {
+          "name": "rvc_application_main",
+          "demangled_name": "rvc_application_main",
+          "start_line": 3,
+          "start_column": 5,
+          "end_line": 8,
+          "end_column": 1,
+          "blocks": 3,
+          "blocks_executed": 3,
+          "execution_count": 1,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        }
+      ],
+      "lines": [
+        {
+          "line_number": 3,
+          "function_name": "rvc_application_main",
+          "count": 1,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 6,
+          "function_name": "rvc_application_main",
+          "count": 3,
+          "unexecuted_block": false,
+          "block_ids": [
+            3
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 3,
+              "destination_block_id": 1,
+              "returned": 2
+            }
+          ],
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}

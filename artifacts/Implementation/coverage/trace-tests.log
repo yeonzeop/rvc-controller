@@ -1,0 +1,467 @@
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Sensors.Q8AllSixteenSnapshotsRemainAtomic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Sensors
+[ RUN      ] Sensors.Q8AllSixteenSnapshotsRemainAtomic
+[       OK ] Sensors.Q8AllSixteenSnapshotsRemainAtomic (0 ms)
+[----------] 1 test from Sensors (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllInputs/SituationTest
+[ RUN      ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7
+[       OK ] AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7 (0 ms)
+[----------] 1 test from AllInputs/SituationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+[       OK ] Fsm.Q1Q5ObstacleOverridesEveryStateAndDust (2 ms)
+[----------] 1 test from Fsm (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+[       OK ] Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+[       OK ] Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+[       OK ] Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks (1 ms)
+[----------] 1 test from Fsm (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+[       OK ] Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q5NearMaximumTickDoesNotOverflow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q5NearMaximumTickDoesNotOverflow
+[       OK ] Fsm.Q5NearMaximumTickDoesNotOverflow (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q1SideObstaclesAloneDoNotAvoid
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q1SideObstaclesAloneDoNotAvoid
+[       OK ] Fsm.Q1SideObstaclesAloneDoNotAvoid (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.SplitPlanPreservesEveryValidOutput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.SplitPlanPreservesEveryValidOutput
+[       OK ] Fsm.SplitPlanPreservesEveryValidOutput (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/0
+[       OK ] AllSides/TurnTest.Q2DirectionTable/0 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/1
+[       OK ] AllSides/TurnTest.Q2DirectionTable/1 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/2
+[       OK ] AllSides/TurnTest.Q2DirectionTable/2 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/3
+[       OK ] AllSides/TurnTest.Q2DirectionTable/3 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ControllerInitial
+[ RUN      ] ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust
+[       OK ] ControllerInitial.Q7StartsWithNormalCleaningWhenNoFrontObstacleOrDust (0 ms)
+[----------] 1 test from ControllerInitial (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Ports.SnapshotAndExternalTickAreReadOnce
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ports
+[ RUN      ] Ports.SnapshotAndExternalTickAreReadOnce
+[       OK ] Ports.SnapshotAndExternalTickAreReadOnce (0 ms)
+[----------] 1 test from Ports (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ports
+[ RUN      ] Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+[       OK ] Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt (0 ms)
+[----------] 1 test from Ports (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ports
+[ RUN      ] Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+[       OK ] Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder (0 ms)
+[----------] 1 test from Ports (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+[       OK ] Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn (3 ms)
+[----------] 1 test from Controller (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (3 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8
+[       OK ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Main
+[ RUN      ] Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy
+[       OK ] Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy (0 ms)
+[----------] 1 test from Main (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.

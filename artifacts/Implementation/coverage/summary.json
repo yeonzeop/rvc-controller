@@ -1,0 +1,34 @@
+{
+  "metrics": {
+    "Statement": {
+      "covered": 61,
+      "total": 61,
+      "percent": 100.0
+    },
+    "Branch": {
+      "covered": 34,
+      "total": 34,
+      "percent": 100.0
+    },
+    "MC/DC": {
+      "covered": 18,
+      "total": 18,
+      "percent": 100.0
+    }
+  },
+  "traced_tests": 36,
+  "native_gcc_condition_outcomes": {
+    "covered": 34,
+    "total": 34
+  },
+  "source_sha256": {
+    "src/controller.c": "4b82a97edb3d085a3b8346eb4c26fe15566b8c37433aa393857fc9dedb82ceb0",
+    "src/fsm.c": "36435854098b2fc9918a830c3f8d33cf5a7468f49eacf2390b912b226c366416",
+    "src/main.c": "37c1844675af8aaa48cb1fcc150181d4233477f75623cba28231e9d204cd45af",
+    "src/outputs.c": "d4a5d04bcc6bccb90f6866f418f391b13557509faf9e893ea95ae650822b859a",
+    "src/ports.c": "55fe71295d9a33c3d6f0772d5e5df412c6b0d40129d7a9bd8c5460d5d3212576",
+    "src/sensors.c": "eac04e898218ac8247fc1d84d0e010f084da3d9817b86cb566b23a5c8b248297"
+  },
+  "gcov_version": "gcov (Homebrew GCC 16.2.0) 16.2.0",
+  "clang_version": "Apple clang version 21.0.0 (clang-2100.0.123.102)"
+}

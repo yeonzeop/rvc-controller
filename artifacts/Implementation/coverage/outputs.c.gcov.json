@@ -1,0 +1,155 @@
+{
+  "format_version": "2",
+  "gcc_version": "16.2.0",
+  "current_working_directory": "/Users/yeonzeop/Desktop/rvc-controller/build",
+  "data_file": "/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/outputs.c.gcno",
+  "files": [
+    {
+      "file": "/Users/yeonzeop/Desktop/rvc-controller/src/outputs.c",
+      "functions": [
+        {
+          "name": "rvc_write_outputs",
+          "demangled_name": "rvc_write_outputs",
+          "start_line": 3,
+          "start_column": 6,
+          "end_line": 12,
+          "end_column": 1,
+          "blocks": 6,
+          "blocks_executed": 6,
+          "execution_count": 18,
+          "total_prime_paths": 0,
+          "covered_prime_paths": 0,
+          "prime_path_coverage": []
+        }
+      ],
+      "lines": [
+        {
+          "line_number": 3,
+          "function_name": "rvc_write_outputs",
+          "count": 18,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        },
+        {
+          "line_number": 5,
+          "function_name": "rvc_write_outputs",
+          "count": 18,
+          "unexecuted_block": false,
+          "block_ids": [
+            2
+          ],
+          "branches": [
+            {
+              "count": 6,
+              "throw": false,
+              "fallthrough": true,
+              "source_block_id": 2,
+              "destination_block_id": 3
+            },
+            {
+              "count": 12,
+              "throw": false,
+              "fallthrough": false,
+              "source_block_id": 2,
+              "destination_block_id": 5
+            }
+          ],
+          "calls": [],
+          "conditions": [
+            {
+              "count": 2,
+              "covered": 2,
+              "not_covered_true": [],
+              "not_covered_false": []
+            }
+          ]
+        },
+        {
+          "line_number": 6,
+          "function_name": "rvc_write_outputs",
+          "count": 6,
+          "unexecuted_block": false,
+          "block_ids": [
+            3
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 3,
+              "destination_block_id": 1,
+              "returned": 6
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 7,
+          "function_name": "rvc_write_outputs",
+          "count": 6,
+          "unexecuted_block": false,
+          "block_ids": [
+            4
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 4,
+              "destination_block_id": 1,
+              "returned": 6
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 9,
+          "function_name": "rvc_write_outputs",
+          "count": 12,
+          "unexecuted_block": false,
+          "block_ids": [
+            5
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 5,
+              "destination_block_id": 1,
+              "returned": 12
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 10,
+          "function_name": "rvc_write_outputs",
+          "count": 12,
+          "unexecuted_block": false,
+          "block_ids": [
+            6
+          ],
+          "branches": [],
+          "calls": [
+            {
+              "source_block_id": 6,
+              "destination_block_id": 1,
+              "returned": 11
+            }
+          ],
+          "conditions": []
+        },
+        {
+          "line_number": 12,
+          "function_name": "rvc_write_outputs",
+          "count": 17,
+          "unexecuted_block": false,
+          "block_ids": [],
+          "branches": [],
+          "calls": [],
+          "conditions": []
+        }
+      ]
+    }
+  ]
+}
