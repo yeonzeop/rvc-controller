@@ -1,0 +1,18 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/yeonzeop/Desktop/rvc-controller/build
+[ 17%] Building C object CMakeFiles/rvc.dir/src/controller.c.o
+[ 17%] Building C object CMakeFiles/rvc.dir/src/ports.c.o
+[ 17%] Building C object CMakeFiles/rvc.dir/src/outputs.c.o
+[ 29%] Built target gtest
+[ 41%] Built target gtest_main
+[ 47%] Linking C static library librvc.a
+[ 58%] Built target rvc
+[ 64%] Building CXX object CMakeFiles/integration_test.dir/tests/integration_test.cpp.o
+[ 70%] Building CXX object CMakeFiles/integration_test.dir/tests/fake_platform.cpp.o
+[ 82%] Linking CXX executable fsm_test
+[ 82%] Linking CXX executable sensors_test
+[ 88%] Built target fsm_test
+[ 94%] Built target sensors_test
+[100%] Linking CXX executable integration_test
+[100%] Built target integration_test

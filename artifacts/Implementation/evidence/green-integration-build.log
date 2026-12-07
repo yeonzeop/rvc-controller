@@ -1,0 +1,16 @@
+[  5%] Building C object CMakeFiles/rvc.dir/src/ports.c.o
+[ 11%] Building C object CMakeFiles/rvc.dir/src/controller.c.o
+[ 17%] Building C object CMakeFiles/rvc.dir/src/outputs.c.o
+[ 29%] Built target gtest
+[ 41%] Built target gtest_main
+[ 47%] Linking C static library librvc.a
+[ 58%] Built target rvc
+[ 70%] Linking CXX executable fsm_test
+[ 70%] Linking CXX executable sensors_test
+[ 76%] Linking CXX executable integration_test
+[ 82%] Built target sensors_test
+libgcov profiling error:/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/controller.c.gcda:overwriting an existing profile data with a different checksum
+libgcov profiling error:/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/outputs.c.gcda:overwriting an existing profile data with a different checksum
+libgcov profiling error:/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/ports.c.gcda:overwriting an existing profile data with a different checksum
+[ 94%] Built target integration_test
+[100%] Built target fsm_test

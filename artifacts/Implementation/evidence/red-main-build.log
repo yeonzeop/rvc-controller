@@ -1,0 +1,25 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/yeonzeop/Desktop/rvc-controller/build
+[  4%] Building C object CMakeFiles/rvc_entry_test.dir/src/main.c.o
+[  9%] Building C object CMakeFiles/rvc_entry.dir/src/main.c.o
+[ 13%] Building C object CMakeFiles/rvc.dir/src/ports.c.o
+[ 22%] Built target gtest
+[ 31%] Built target gtest_main
+[ 31%] Built target rvc_entry_test
+[ 31%] Built target rvc_entry
+[ 36%] Linking C static library librvc.a
+[ 54%] Built target rvc
+[ 59%] Building CXX object CMakeFiles/main_test.dir/tests/main_test.cpp.o
+[ 68%] Linking CXX executable sensors_test
+[ 68%] Linking CXX executable fsm_test
+[ 72%] Building CXX object CMakeFiles/integration_test.dir/tests/integration_test.cpp.o
+[ 77%] Built target sensors_test
+[ 81%] Building CXX object CMakeFiles/integration_test.dir/tests/fake_platform.cpp.o
+[ 86%] Built target fsm_test
+[ 90%] Building CXX object CMakeFiles/main_test.dir/tests/fake_platform.cpp.o
+[ 95%] Linking CXX executable main_test
+[100%] Linking CXX executable integration_test
+[100%] Built target main_test
+libgcov profiling error:/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/ports.c.gcda:overwriting an existing profile data with a different checksum
+[100%] Built target integration_test

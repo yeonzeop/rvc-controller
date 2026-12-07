@@ -1,0 +1,53 @@
+Test project /Users/yeonzeop/Desktop/rvc-controller/build
+    Start 35: Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy
+1/1 Test #35: Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Main
+[ RUN      ] Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy
+/Users/yeonzeop/Desktop/rvc-controller/tests/main_test.cpp:19: Failure
+Failed
+Main must keep evaluating
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/main_test.cpp:22: Failure
+Expected equality of these values:
+  fake.ticks
+    Which is: 0
+  3u
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/main_test.cpp:23: Failure
+Expected equality of these values:
+  fake.snapshots
+    Which is: 0
+  3u
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/main_test.cpp:26: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_BOOST
+    Which is: 2
+
+[  FAILED  ] Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy (0 ms)
+[----------] 1 test from Main (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy
+
+ 1 FAILED TEST
+
+
+0% tests passed, 1 tests failed out of 1
+
+Total Test time (real) =   0.03 sec
+
+The following tests FAILED:
+	 35 - Main.Q7RepeatsControllerWithoutInventingTickOrExitPolicy (Failed)
+Errors while running CTest

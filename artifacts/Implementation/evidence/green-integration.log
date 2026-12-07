@@ -1,0 +1,73 @@
+Test project /Users/yeonzeop/Desktop/rvc-controller/build
+      Start  1: Sensors.Q8AllSixteenSnapshotsRemainAtomic
+ 1/34 Test  #1: Sensors.Q8AllSixteenSnapshotsRemainAtomic ............................   Passed    0.03 sec
+      Start  2: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0
+ 2/34 Test  #2: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0 ...................   Passed    0.03 sec
+      Start  3: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1
+ 3/34 Test  #3: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1 ...................   Passed    0.02 sec
+      Start  4: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2
+ 4/34 Test  #4: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2 ...................   Passed    0.03 sec
+      Start  5: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3
+ 5/34 Test  #5: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3 ...................   Passed    0.02 sec
+      Start  6: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4
+ 6/34 Test  #6: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4 ...................   Passed    0.02 sec
+      Start  7: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5
+ 7/34 Test  #7: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5 ...................   Passed    0.02 sec
+      Start  8: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6
+ 8/34 Test  #8: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6 ...................   Passed    0.02 sec
+      Start  9: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7
+ 9/34 Test  #9: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7 ...................   Passed    0.02 sec
+      Start 10: Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+10/34 Test #10: Fsm.Q1Q5ObstacleOverridesEveryStateAndDust ...........................   Passed    0.03 sec
+      Start 11: Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+11/34 Test #11: Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick ..................   Passed    0.03 sec
+      Start 12: Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+12/34 Test #12: Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost ..........   Passed    0.03 sec
+      Start 13: Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+13/34 Test #13: Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks .........................   Passed    0.03 sec
+      Start 14: Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+14/34 Test #14: Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay ............   Passed    0.03 sec
+      Start 15: Fsm.Q5NearMaximumTickDoesNotOverflow
+15/34 Test #15: Fsm.Q5NearMaximumTickDoesNotOverflow .................................   Passed    0.03 sec
+      Start 16: Fsm.Q1SideObstaclesAloneDoNotAvoid
+16/34 Test #16: Fsm.Q1SideObstaclesAloneDoNotAvoid ...................................   Passed    0.03 sec
+      Start 17: Fsm.SplitPlanPreservesEveryValidOutput
+17/34 Test #17: Fsm.SplitPlanPreservesEveryValidOutput ...............................   Passed    0.03 sec
+      Start 18: AllSides/TurnTest.Q2DirectionTable/0
+18/34 Test #18: AllSides/TurnTest.Q2DirectionTable/0 .................................   Passed    0.03 sec
+      Start 19: AllSides/TurnTest.Q2DirectionTable/1
+19/34 Test #19: AllSides/TurnTest.Q2DirectionTable/1 .................................   Passed    0.02 sec
+      Start 20: AllSides/TurnTest.Q2DirectionTable/2
+20/34 Test #20: AllSides/TurnTest.Q2DirectionTable/2 .................................   Passed    0.03 sec
+      Start 21: AllSides/TurnTest.Q2DirectionTable/3
+21/34 Test #21: AllSides/TurnTest.Q2DirectionTable/3 .................................   Passed    0.03 sec
+      Start 22: Ports.SnapshotAndExternalTickAreReadOnce
+22/34 Test #22: Ports.SnapshotAndExternalTickAreReadOnce .............................   Passed    0.03 sec
+      Start 23: Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+23/34 Test #23: Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt ...............   Passed    0.03 sec
+      Start 24: Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+24/34 Test #24: Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder ........................   Passed    0.03 sec
+      Start 25: Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+25/34 Test #25: Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn ........   Passed    0.03 sec
+      Start 26: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0
+26/34 Test #26: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0 ...   Passed    0.03 sec
+      Start 27: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1
+27/34 Test #27: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1 ...   Passed    0.03 sec
+      Start 28: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2
+28/34 Test #28: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2 ...   Passed    0.03 sec
+      Start 29: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3
+29/34 Test #29: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3 ...   Passed    0.03 sec
+      Start 30: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4
+30/34 Test #30: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4 ...   Passed    0.03 sec
+      Start 31: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5
+31/34 Test #31: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5 ...   Passed    0.03 sec
+      Start 32: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6
+32/34 Test #32: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6 ...   Passed    0.03 sec
+      Start 33: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7
+33/34 Test #33: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7 ...   Passed    0.03 sec
+      Start 34: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8
+34/34 Test #34: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8 ...   Passed    0.03 sec
+
+100% tests passed out of 34
+
+Total Test time (real) =   0.89 sec

@@ -112,3 +112,12 @@ Mermaid 렌더링, C 컴파일, 단위/시스템 테스트, 커버리지 측정�
 - 결정: 회전 미완료는 Evaluation 없이 처리한다. 회전 완료/강화 만료 뒤 같은 센서 묶음의 Normal 평가를 수행한다. 비감소·비래핑 uint64_t Tick 계약에 따라 차이를 계산하여 덧셈 오버플로를 피한다. 재귀와 시간 증가를 추가하지 않는다.
 - 실행: `cmake --build build -j 4`, `ctest --test-dir build --output-on-failure`. RED에서 신규 12개 중 11개 실패, GREEN에서 전체 21개 통과. evidence/red-fsm.log와 green-fsm.log에 보존했다.
 - 한계: 현재 실행 결과는 단위 기능 증거이며 최종 커버리지 및 시스템 테스트 결과가 아니다. 별도 리팩터 변경은 필요하지 않아 함수 경계·중복 없는 공통 Normal 평가를 검토하고 전체 회귀를 실행했다.
+
+### D-08 — 내부 포트, 출력 순서 및 Controller 실행
+
+- 근거: SD 14개 모듈의 호출 계층·순서 및 내부 회전 계약, Q3/Q4/Q6/Q7/Q8.
+- 결정: ReadProgress는 내부 실행 각도가 방향별 목표 이상인지 판단한다. Current Tick은 같은 주기에 한 번만 취득한다. Turning 미완료에는 snapshot을 취득하지 않는다. Off 출력은 청소 중단 후 회전, Normal/Boost는 전진 후 청소 순서다. 내부 실행부의 새 회전 초기화/유지 계약은 테스트 대역에서 검증하고 물리 구현은 R6에 따라 제공하지 않는다.
+- Main은 종료 정책 없이 Controller 호출을 반복한다. 단위 테스트에서는 동일 main.c의 심볼만 변경하여 GoogleTest 진입점과 충돌을 피하고, 세 주기 후 내부 대역에서 longjmp로 테스트에 복귀한다. 제품 종료 기능은 추가하지 않는다.
+- 실행: RED 통합 테스트 신규 13개 모두 실패 후 GREEN 전체 34개 통과. Main RED 1개 실패 후 GREEN 전체 35개 통과. `cmake --build build -j 4`, `ctest --test-dir build --output-on-failure` 및 evidence/{red,green}-{integration,main}*.log 참조.
+- 검토/리팩터: 완료 비교를 명시적 if로 표현하여 목표 도달 여부의 양쪽 결과를 계측하고 미완료 기본값을 유지했다. 전체 회귀를 재실행했다. 생산 C 소스에 테스트용 상태 초기화/완료 주입 API는 없다.
+- 한계: 제공 빌드 산출물은 controller 정적 라이브러리와 실제 main 진입점 object다. 실행 가능한 HW 제품에는 내부 backend 구현이 필요하다. 단위 통합 테스트는 웹 기반 시스템 테스트를 대신하지 않는다.

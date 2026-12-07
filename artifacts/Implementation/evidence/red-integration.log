@@ -1,0 +1,759 @@
+Test project /Users/yeonzeop/Desktop/rvc-controller/build
+      Start  1: Sensors.Q8AllSixteenSnapshotsRemainAtomic
+ 1/34 Test  #1: Sensors.Q8AllSixteenSnapshotsRemainAtomic ............................   Passed    0.03 sec
+      Start  2: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0
+ 2/34 Test  #2: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0 ...................   Passed    0.03 sec
+      Start  3: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1
+ 3/34 Test  #3: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1 ...................   Passed    0.02 sec
+      Start  4: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2
+ 4/34 Test  #4: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2 ...................   Passed    0.02 sec
+      Start  5: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3
+ 5/34 Test  #5: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3 ...................   Passed    0.02 sec
+      Start  6: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4
+ 6/34 Test  #6: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4 ...................   Passed    0.03 sec
+      Start  7: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5
+ 7/34 Test  #7: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5 ...................   Passed    0.03 sec
+      Start  8: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6
+ 8/34 Test  #8: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6 ...................   Passed    0.02 sec
+      Start  9: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7
+ 9/34 Test  #9: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7 ...................   Passed    0.02 sec
+      Start 10: Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+10/34 Test #10: Fsm.Q1Q5ObstacleOverridesEveryStateAndDust ...........................   Passed    0.03 sec
+      Start 11: Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+11/34 Test #11: Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick ..................   Passed    0.03 sec
+      Start 12: Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+12/34 Test #12: Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost ..........   Passed    0.03 sec
+      Start 13: Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+13/34 Test #13: Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks .........................   Passed    0.03 sec
+      Start 14: Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+14/34 Test #14: Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay ............   Passed    0.03 sec
+      Start 15: Fsm.Q5NearMaximumTickDoesNotOverflow
+15/34 Test #15: Fsm.Q5NearMaximumTickDoesNotOverflow .................................   Passed    0.03 sec
+      Start 16: Fsm.Q1SideObstaclesAloneDoNotAvoid
+16/34 Test #16: Fsm.Q1SideObstaclesAloneDoNotAvoid ...................................   Passed    0.03 sec
+      Start 17: Fsm.SplitPlanPreservesEveryValidOutput
+17/34 Test #17: Fsm.SplitPlanPreservesEveryValidOutput ...............................   Passed    0.03 sec
+      Start 18: AllSides/TurnTest.Q2DirectionTable/0
+18/34 Test #18: AllSides/TurnTest.Q2DirectionTable/0 .................................   Passed    0.03 sec
+      Start 19: AllSides/TurnTest.Q2DirectionTable/1
+19/34 Test #19: AllSides/TurnTest.Q2DirectionTable/1 .................................   Passed    0.03 sec
+      Start 20: AllSides/TurnTest.Q2DirectionTable/2
+20/34 Test #20: AllSides/TurnTest.Q2DirectionTable/2 .................................   Passed    0.03 sec
+      Start 21: AllSides/TurnTest.Q2DirectionTable/3
+21/34 Test #21: AllSides/TurnTest.Q2DirectionTable/3 .................................   Passed    0.03 sec
+      Start 22: Ports.SnapshotAndExternalTickAreReadOnce
+22/34 Test #22: Ports.SnapshotAndExternalTickAreReadOnce .............................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Ports.SnapshotAndExternalTickAreReadOnce
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ports
+[ RUN      ] Ports.SnapshotAndExternalTickAreReadOnce
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:13: Failure
+Value of: s.front
+  Actual: false
+Expected: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:15: Failure
+Value of: s.right
+  Actual: false
+Expected: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:16: Failure
+Value of: s.dust
+  Actual: false
+Expected: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:18: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  314u
+    Which is: 314
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:20: Failure
+Expected equality of these values:
+  fake.snapshots
+    Which is: 0
+  1u
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:21: Failure
+Expected equality of these values:
+  fake.ticks
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] Ports.SnapshotAndExternalTickAreReadOnce (0 ms)
+[----------] 1 test from Ports (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Ports.SnapshotAndExternalTickAreReadOnce
+
+ 1 FAILED TEST
+
+      Start 23: Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+23/34 Test #23: Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt ...............***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ports
+[ RUN      ] Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:47: Failure
+Expected equality of these values:
+  fake.direction
+    Which is: 0
+  dir
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:48: Failure
+Expected equality of these values:
+  fake.target
+    Which is: 0
+  dir == RVC_TURN_AROUND ? 180u : 90u
+    Which is: 90
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:53: Failure
+Value of: rvc_read_progress(true, dir).turn_complete
+  Actual: false
+Expected: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:47: Failure
+Expected equality of these values:
+  fake.direction
+    Which is: 0
+  dir
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:48: Failure
+Expected equality of these values:
+  fake.target
+    Which is: 0
+  dir == RVC_TURN_AROUND ? 180u : 90u
+    Which is: 90
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:53: Failure
+Value of: rvc_read_progress(true, dir).turn_complete
+  Actual: false
+Expected: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:47: Failure
+Expected equality of these values:
+  fake.direction
+    Which is: 0
+  dir
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:48: Failure
+Expected equality of these values:
+  fake.target
+    Which is: 0
+  dir == RVC_TURN_AROUND ? 180u : 90u
+    Which is: 180
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:53: Failure
+Value of: rvc_read_progress(true, dir).turn_complete
+  Actual: false
+Expected: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:57: Failure
+Expected equality of these values:
+  fake.starts
+    Which is: 0
+  6u
+    Which is: 6
+
+[  FAILED  ] Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt (0 ms)
+[----------] 1 test from Ports (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt
+
+ 1 FAILED TEST
+
+      Start 24: Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+24/34 Test #24: Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder ........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ports
+[ RUN      ] Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:64: Failure
+Expected equality of these values:
+  fake.events
+    Which is: {}
+  (std::vector<char>{'C', 'B'})
+    Which is: { 'C' (67, 0x43), 'B' (66, 0x42) }
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:65: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_OFF
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:70: Failure
+Expected equality of these values:
+  fake.events
+    Which is: {}
+  (std::vector<char>{'D', 'C'})
+    Which is: { 'D' (68, 0x44), 'C' (67, 0x43) }
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:70: Failure
+Expected equality of these values:
+  fake.events
+    Which is: {}
+  (std::vector<char>{'D', 'C'})
+    Which is: { 'D' (68, 0x44), 'C' (67, 0x43) }
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:71: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  mode
+    Which is: 2
+
+[  FAILED  ] Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder (0 ms)
+[----------] 1 test from Ports (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder
+
+ 1 FAILED TEST
+
+      Start 25: Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+25/34 Test #25: Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn ........***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Controller
+[ RUN      ] Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:81: Failure
+Expected equality of these values:
+  fake.events
+    Which is: {}
+  (std::vector<char>{'T', 'S', 'C', 'B'})
+    Which is: { 'T' (84, 0x54), 'S' (83, 0x53), 'C' (67, 0x43), 'B' (66, 0x42) }
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:82: Failure
+Expected equality of these values:
+  fake.direction
+    Which is: 0
+  RVC_LEFT
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:83: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_OFF
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:84: Failure
+Expected equality of these values:
+  fake.snapshots
+    Which is: 0
+  1u
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:90: Failure
+Expected equality of these values:
+  fake.events
+    Which is: {}
+  (std::vector<char>{'T', 'P', 'C', 'D'})
+    Which is: { 'T' (84, 0x54), 'P' (80, 0x50), 'C' (67, 0x43), 'D' (68, 0x44) }
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:91: Failure
+Expected equality of these values:
+  fake.snapshots
+    Which is: 0
+  1u
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:92: Failure
+Expected equality of these values:
+  fake.starts
+    Which is: 0
+  1u
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:93: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_OFF
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:99: Failure
+Expected equality of these values:
+  fake.events
+    Which is: {}
+  (std::vector<char>{'T', 'P', 'S', 'C', 'B'})
+    Which is: { 'T' (84, 0x54), 'P' (80, 0x50), 'S' (83, 0x53), 'C' (67, 0x43), 'B' (66, 0x42) }
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:100: Failure
+Expected equality of these values:
+  fake.direction
+    Which is: 0
+  RVC_TURN_AROUND
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:101: Failure
+Expected equality of these values:
+  fake.degrees
+    Which is: 90
+  0
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:102: Failure
+Expected equality of these values:
+  fake.target
+    Which is: 0
+  180u
+    Which is: 180
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:106: Failure
+Expected equality of these values:
+  fake.snapshots
+    Which is: 0
+  2u
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:110: Failure
+Expected equality of these values:
+  fake.snapshots
+    Which is: 0
+  3u
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:112: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_BOOST
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:113: Failure
+Expected equality of these values:
+  fake.starts
+    Which is: 0
+  2u
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:117: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_BOOST
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:120: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_BOOST
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:127: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_BOOST
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:131: Failure
+Expected equality of these values:
+  fake.direction
+    Which is: 0
+  RVC_RIGHT
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:132: Failure
+Expected equality of these values:
+  fake.cleaning
+    Which is: 0
+  RVC_OFF
+    Which is: 1
+
+[  FAILED  ] Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn (0 ms)
+[----------] 1 test from Controller (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn
+
+ 1 FAILED TEST
+
+      Start 26: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0
+26/34 Test #26: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0, where GetParam() = 0 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0, where GetParam() = 0
+
+ 1 FAILED TEST
+
+      Start 27: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1
+27/34 Test #27: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:38: Failure
+Expected equality of these values:
+  p.turn_complete
+    Which is: false
+  index % 3 != 0
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1, where GetParam() = 1 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1, where GetParam() = 1
+
+ 1 FAILED TEST
+
+      Start 28: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2
+28/34 Test #28: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:38: Failure
+Expected equality of these values:
+  p.turn_complete
+    Which is: false
+  index % 3 != 0
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2, where GetParam() = 2 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2, where GetParam() = 2
+
+ 1 FAILED TEST
+
+      Start 29: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3
+29/34 Test #29: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3, where GetParam() = 3 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3, where GetParam() = 3
+
+ 1 FAILED TEST
+
+      Start 30: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4
+30/34 Test #30: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:38: Failure
+Expected equality of these values:
+  p.turn_complete
+    Which is: false
+  index % 3 != 0
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4, where GetParam() = 4 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4, where GetParam() = 4
+
+ 1 FAILED TEST
+
+      Start 31: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5
+31/34 Test #31: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:38: Failure
+Expected equality of these values:
+  p.turn_complete
+    Which is: false
+  index % 3 != 0
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5, where GetParam() = 5 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5, where GetParam() = 5
+
+ 1 FAILED TEST
+
+      Start 32: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6
+32/34 Test #32: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6, where GetParam() = 6 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6, where GetParam() = 6
+
+ 1 FAILED TEST
+
+      Start 33: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7
+33/34 Test #33: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:38: Failure
+Expected equality of these values:
+  p.turn_complete
+    Which is: false
+  index % 3 != 0
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7, where GetParam() = 7 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7, where GetParam() = 7
+
+ 1 FAILED TEST
+
+      Start 34: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8
+34/34 Test #34: AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8 ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllTargets/AngleTest
+[ RUN      ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:37: Failure
+Expected equality of these values:
+  p.now_tick
+    Which is: 0
+  18446744073709551615ULL
+    Which is: 18446744073709551615
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:38: Failure
+Expected equality of these values:
+  p.turn_complete
+    Which is: false
+  index % 3 != 0
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/integration_test.cpp:39: Failure
+Expected equality of these values:
+  fake.progress_reads
+    Which is: 0
+  1u
+    Which is: 1
+
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8, where GetParam() = 8 (0 ms)
+[----------] 1 test from AllTargets/AngleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8, where GetParam() = 8
+
+ 1 FAILED TEST
+
+
+62% tests passed, 13 tests failed out of 34
+
+Total Test time (real) =   0.90 sec
+
+The following tests FAILED:
+	 22 - Ports.SnapshotAndExternalTickAreReadOnce (Failed)
+	 23 - Ports.Q3NewTurnResetsProgressAndMaintainingPreservesIt (Failed)
+	 24 - Ports.Q4Q6OnlyFinalPlanAndRequiredOutputOrder (Failed)
+	 25 - Controller.Q1ThroughQ8LifecycleWithFreshSnapshotAfterEachTurn (Failed)
+	 26 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/0 (Failed)
+	 27 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/1 (Failed)
+	 28 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/2 (Failed)
+	 29 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/3 (Failed)
+	 30 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/4 (Failed)
+	 31 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/5 (Failed)
+	 32 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/6 (Failed)
+	 33 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/7 (Failed)
+	 34 - AllTargets/AngleTest.Q3ActualAngleThresholdWithoutTimeAssumption/8 (Failed)
+Errors while running CTest
