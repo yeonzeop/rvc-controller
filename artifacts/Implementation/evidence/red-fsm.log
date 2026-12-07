@@ -1,0 +1,1270 @@
+Test project /Users/yeonzeop/Desktop/rvc-controller/build
+      Start  1: Sensors.Q8AllSixteenSnapshotsRemainAtomic
+ 1/21 Test  #1: Sensors.Q8AllSixteenSnapshotsRemainAtomic .....................   Passed    0.03 sec
+      Start  2: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0
+ 2/21 Test  #2: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/0 ............   Passed    0.03 sec
+      Start  3: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1
+ 3/21 Test  #3: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/1 ............   Passed    0.03 sec
+      Start  4: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2
+ 4/21 Test  #4: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/2 ............   Passed    0.03 sec
+      Start  5: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3
+ 5/21 Test  #5: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/3 ............   Passed    0.02 sec
+      Start  6: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4
+ 6/21 Test  #6: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/4 ............   Passed    0.02 sec
+      Start  7: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5
+ 7/21 Test  #7: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/5 ............   Passed    0.03 sec
+      Start  8: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6
+ 8/21 Test  #8: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/6 ............   Passed    0.02 sec
+      Start  9: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7
+ 9/21 Test  #9: AllInputs/SituationTest.Q1FrontOnlyAndAllBlocked/7 ............   Passed    0.03 sec
+      Start 10: Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+10/21 Test #10: Fsm.Q1Q5ObstacleOverridesEveryStateAndDust ....................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 0
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:40: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 1
+  STATE_TURNING
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:20: Failure
+Expected equality of these values:
+  d.begin_turn
+    Which is: false
+  begin
+    Which is: true
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:41: Failure
+Expected equality of these values:
+  ctx.active_direction
+    Which is: 1
+  directions[bits & 3]
+    Which is: 3
+
+[  FAILED  ] Fsm.Q1Q5ObstacleOverridesEveryStateAndDust (2 ms)
+[----------] 1 test from Fsm (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.Q1Q5ObstacleOverridesEveryStateAndDust
+
+ 1 FAILED TEST
+
+      Start 11: Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+11/21 Test #11: Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick ...........***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:18: Failure
+Expected equality of these values:
+  d.plan.motion
+    Which is: 0
+  motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 1
+
+[  FAILED  ] Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick
+
+ 1 FAILED TEST
+
+      Start 12: Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+12/21 Test #12: Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost ...***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:62: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 2
+  dust ? STATE_BOOST : STATE_NORMAL
+    Which is: 0
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:62: Failure
+Expected equality of these values:
+  ctx.state
+    Which is: 2
+  dust ? STATE_BOOST : STATE_NORMAL
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:63: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 7
+  100u
+    Which is: 100
+
+[  FAILED  ] Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost
+
+ 1 FAILED TEST
+
+      Start 13: Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+13/21 Test #13: Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks ..................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:71: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:75: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:75: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:75: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:75: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:75: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:75: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 0
+  100u
+    Which is: 100
+
+[  FAILED  ] Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks
+
+ 1 FAILED TEST
+
+      Start 14: Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+14/21 Test #14: Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay .....***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:86: Failure
+Expected equality of these values:
+  ctx.boost_started_tick
+    Which is: 200
+  203u
+    Which is: 203
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+[  FAILED  ] Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay
+
+ 1 FAILED TEST
+
+      Start 15: Fsm.Q5NearMaximumTickDoesNotOverflow
+15/21 Test #15: Fsm.Q5NearMaximumTickDoesNotOverflow ..........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.Q5NearMaximumTickDoesNotOverflow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.Q5NearMaximumTickDoesNotOverflow
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:19: Failure
+Expected equality of these values:
+  d.plan.cleaning
+    Which is: 0
+  cleaning
+    Which is: 2
+
+[  FAILED  ] Fsm.Q5NearMaximumTickDoesNotOverflow (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.Q5NearMaximumTickDoesNotOverflow
+
+ 1 FAILED TEST
+
+      Start 16: Fsm.Q1SideObstaclesAloneDoNotAvoid
+16/21 Test #16: Fsm.Q1SideObstaclesAloneDoNotAvoid ............................   Passed    0.03 sec
+      Start 17: Fsm.SplitPlanPreservesEveryValidOutput
+17/21 Test #17: Fsm.SplitPlanPreservesEveryValidOutput ........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = Fsm.SplitPlanPreservesEveryValidOutput
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Fsm
+[ RUN      ] Fsm.SplitPlanPreservesEveryValidOutput
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:114: Failure
+Expected equality of these values:
+  intents.cleaning
+    Which is: 0
+  p.cleaning
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:113: Failure
+Expected equality of these values:
+  intents.motion
+    Which is: 0
+  p.motion
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:114: Failure
+Expected equality of these values:
+  intents.cleaning
+    Which is: 0
+  p.cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:113: Failure
+Expected equality of these values:
+  intents.motion
+    Which is: 0
+  p.motion
+    Which is: 2
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:114: Failure
+Expected equality of these values:
+  intents.cleaning
+    Which is: 0
+  p.cleaning
+    Which is: 1
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:113: Failure
+Expected equality of these values:
+  intents.motion
+    Which is: 0
+  p.motion
+    Which is: 3
+
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:114: Failure
+Expected equality of these values:
+  intents.cleaning
+    Which is: 0
+  p.cleaning
+    Which is: 1
+
+[  FAILED  ] Fsm.SplitPlanPreservesEveryValidOutput (0 ms)
+[----------] 1 test from Fsm (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] Fsm.SplitPlanPreservesEveryValidOutput
+
+ 1 FAILED TEST
+
+      Start 18: AllSides/TurnTest.Q2DirectionTable/0
+18/21 Test #18: AllSides/TurnTest.Q2DirectionTable/0 ..........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/0
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:28: Failure
+Expected equality of these values:
+  rvc_select_turn(bits & 1, bits & 2)
+    Which is: 0
+  expected[bits]
+    Which is: 2
+
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/0, where GetParam() = 0 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/0, where GetParam() = 0
+
+ 1 FAILED TEST
+
+      Start 19: AllSides/TurnTest.Q2DirectionTable/1
+19/21 Test #19: AllSides/TurnTest.Q2DirectionTable/1 ..........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/1
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:28: Failure
+Expected equality of these values:
+  rvc_select_turn(bits & 1, bits & 2)
+    Which is: 0
+  expected[bits]
+    Which is: 2
+
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/1, where GetParam() = 1 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/1, where GetParam() = 1
+
+ 1 FAILED TEST
+
+      Start 20: AllSides/TurnTest.Q2DirectionTable/2
+20/21 Test #20: AllSides/TurnTest.Q2DirectionTable/2 ..........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/2
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:28: Failure
+Expected equality of these values:
+  rvc_select_turn(bits & 1, bits & 2)
+    Which is: 0
+  expected[bits]
+    Which is: 1
+
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/2, where GetParam() = 2 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/2, where GetParam() = 2
+
+ 1 FAILED TEST
+
+      Start 21: AllSides/TurnTest.Q2DirectionTable/3
+21/21 Test #21: AllSides/TurnTest.Q2DirectionTable/3 ..........................***Failed    0.03 sec
+Running main() from /opt/homebrew/opt/googletest/include/googletest/googletest/src/gtest_main.cc
+Note: Google Test filter = AllSides/TurnTest.Q2DirectionTable/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AllSides/TurnTest
+[ RUN      ] AllSides/TurnTest.Q2DirectionTable/3
+/Users/yeonzeop/Desktop/rvc-controller/tests/fsm_test.cpp:28: Failure
+Expected equality of these values:
+  rvc_select_turn(bits & 1, bits & 2)
+    Which is: 0
+  expected[bits]
+    Which is: 3
+
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/3, where GetParam() = 3 (0 ms)
+[----------] 1 test from AllSides/TurnTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] AllSides/TurnTest.Q2DirectionTable/3, where GetParam() = 3
+
+ 1 FAILED TEST
+
+
+48% tests passed, 11 tests failed out of 21
+
+Total Test time (real) =   0.55 sec
+
+The following tests FAILED:
+	 10 - Fsm.Q1Q5ObstacleOverridesEveryStateAndDust (Failed)
+	 11 - Fsm.Q3IncompleteTurnNeedsNoEvaluationAndIgnoresTick (Failed)
+	 12 - Fsm.Q3Q5CompletedTurnReevaluatesDustWithoutResumingOldBoost (Failed)
+	 13 - Fsm.Q5BoostIgnoresDustUntilThreeElapsedTicks (Failed)
+	 14 - Fsm.Q5ExpiryReentersBoostAtCurrentTickWithoutOneTickDelay (Failed)
+	 15 - Fsm.Q5NearMaximumTickDoesNotOverflow (Failed)
+	 17 - Fsm.SplitPlanPreservesEveryValidOutput (Failed)
+	 18 - AllSides/TurnTest.Q2DirectionTable/0 (Failed)
+	 19 - AllSides/TurnTest.Q2DirectionTable/1 (Failed)
+	 20 - AllSides/TurnTest.Q2DirectionTable/2 (Failed)
+	 21 - AllSides/TurnTest.Q2DirectionTable/3 (Failed)
+Errors while running CTest

@@ -105,3 +105,10 @@ Mermaid 렌더링, C 컴파일, 단위/시스템 테스트, 커버리지 측정�
 - 도구: GCC/G++ 16.2.0, CMake 4.4.5, GoogleTest 1.18.0 소스를 G++로 빌드한다. 설치된 사전 빌드 라이브러리의 C++ ABI 혼용을 피한다.
 - 실행: 센서 기능의 GoogleTest/CTest RED에서 9개 중 8개가 예상대로 실패했다(상수 반환 스텁). 실제 네 입력 조합 해석을 구현한 후 GREEN 결과를 evidence/green-sensors.log에 보존한다. 로그 위치는 artifacts/Implementation/evidence/다.
 - 미검증: HW 동작, 웹 시스템 테스트 및 최종 커버리지. 이후 기능별 실행 기록으로 보완한다.
+
+### D-07 — FSM 및 강화 시간 구현
+
+- 근거: Q1–Q7, FSM 전이표, SD §7. 방향 선택과 FSM 상태 갱신/계획 분리를 별도 함수로 유지했다.
+- 결정: 회전 미완료는 Evaluation 없이 처리한다. 회전 완료/강화 만료 뒤 같은 센서 묶음의 Normal 평가를 수행한다. 비감소·비래핑 uint64_t Tick 계약에 따라 차이를 계산하여 덧셈 오버플로를 피한다. 재귀와 시간 증가를 추가하지 않는다.
+- 실행: `cmake --build build -j 4`, `ctest --test-dir build --output-on-failure`. RED에서 신규 12개 중 11개 실패, GREEN에서 전체 21개 통과. evidence/red-fsm.log와 green-fsm.log에 보존했다.
+- 한계: 현재 실행 결과는 단위 기능 증거이며 최종 커버리지 및 시스템 테스트 결과가 아니다. 별도 리팩터 변경은 필요하지 않아 함수 경계·중복 없는 공통 Normal 평가를 검토하고 전체 회귀를 실행했다.

@@ -1,0 +1,10 @@
+[  9%] Building C object CMakeFiles/rvc.dir/src/fsm.c.o
+[ 27%] Built target gtest
+[ 45%] Built target gtest_main
+[ 54%] Linking C static library librvc.a
+[ 63%] Built target rvc
+[ 72%] Linking CXX executable sensors_test
+[ 81%] Linking CXX executable fsm_test
+libgcov profiling error:/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/fsm.c.gcda:overwriting an existing profile data with a different checksum
+[ 90%] Built target fsm_test
+[100%] Built target sensors_test

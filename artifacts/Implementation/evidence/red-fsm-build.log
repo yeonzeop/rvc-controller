@@ -1,0 +1,13 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/yeonzeop/Desktop/rvc-controller/build
+[  9%] Building C object CMakeFiles/rvc.dir/src/fsm.c.o
+[ 27%] Built target gtest
+[ 45%] Built target gtest_main
+[ 54%] Linking C static library librvc.a
+[ 63%] Built target rvc
+[ 72%] Building CXX object CMakeFiles/fsm_test.dir/tests/fsm_test.cpp.o
+[ 81%] Linking CXX executable sensors_test
+[ 90%] Built target sensors_test
+[100%] Linking CXX executable fsm_test
+[100%] Built target fsm_test
