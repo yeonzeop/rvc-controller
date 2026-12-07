@@ -1,0 +1,8 @@
+[ 12%] Building C object CMakeFiles/rvc.dir/src/sensors.c.o
+[ 37%] Built target gtest
+[ 62%] Built target gtest_main
+[ 75%] Linking C static library librvc.a
+[ 75%] Built target rvc
+[ 87%] Linking CXX executable sensors_test
+libgcov profiling error:/Users/yeonzeop/Desktop/rvc-controller/build/CMakeFiles/rvc.dir/src/sensors.c.gcda:overwriting an existing profile data with a different checksum
+[100%] Built target sensors_test

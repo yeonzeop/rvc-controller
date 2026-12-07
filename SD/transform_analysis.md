@@ -90,3 +90,15 @@ Main이 반복 실행을 담당하고 Controller를 호출한다. Controller가 
 ## 6. 재구현 준비 보완 — 2026-12-06
 
 ReadProgress는 외부 Current Tick 취득과 내부 TurnComplete 조건 전달을 구별하는 보조 함수다. 후자는 새 Afferent 경계가 아니다. 내부 완료 판정의 구체적 방법은 아직 정의되지 않았으며, 이 문서는 고정 회전 시간이나 완료 알고리즘을 확정하지 않는다. [재구현 준비 기록](../docs/reimplementation_preparation.md)의 미정 항목을 해결하고 개정 SA/SD 검토 및 구현 승인을 받은 뒤 TDD를 진행한다.
+
+
+## 내부 회전 실행 계약 확정 — 2026-12-07
+
+신규 SD 기반 구현 요청과 외부 완료 입력·고정 회전 시간 금지에 대한 사용자 후속 지시를 적용한다. 기존 미정 표기는 이전 검토 이력이며 아래 계약으로 구체화한다.
+
+- TurnComplete는 현재 내부 회전 실행부의 `executed_degrees >= target_degrees`다. Left/Right 목표는 90°, TurnAround 목표는 180°다. 진행량은 현재 동작에 대해 실제 실행된 유한한 비음수 각도이며 시간이나 호출 횟수로 추정하지 않는다.
+- SendDirection은 새 회전일 때 내부 실행부의 start_turn(direction, target_degrees)를 호출한다. 실행부는 새 동작의 진행량을 0으로 초기화한다. 유지 명령은 maintain(direction)으로 전달하고 진행량을 초기화하지 않는다. Forward에는 새 회전 시작을 적용하지 않는다.
+- ReadProgress는 Turning일 때만 내부 실행부의 executed_degrees를 조회하여 현재 방향의 목표와 비교한다. 외부 Clock의 Current Tick은 별도로 취득하고 강화 기간에만 사용한다.
+- 실행부의 물리 각도 획득과 모터 제어는 R6의 HW 제외 범위다. 내부 링크 계약은 `src/platform_internal.h`에 두며 공개 컨트롤러 헤더, 외부 센서 묶음, 시뮬레이터 입력에는 노출하지 않는다. 반환 bool 완료 포트를 만들지 않는다.
+- 단위 테스트는 실행부 내부 대역으로 목표 미달/도달/초과, 재시작의 이전 진행량 폐기, 유지 시 진행량 보존을 검증한다. 대역은 HW 동작의 검증 증거가 아니다. HW backend가 없는 실행 파일을 정상 동작 제품으로 제시하지 않는다.
+- 14개 업무 모듈과 그 호출 관계는 유지한다. 기존에 범위 밖으로 둔 말단 포트 내부의 Clock/snapshot/구동 경계를 링크 가능한 내부 함수로 명명한다. 형제 업무 모듈을 우회 호출하지 않는다.
